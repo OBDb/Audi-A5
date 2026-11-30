@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221AC1|f=2016-
+test_cases:
+- expected_values:
+    A5_MQB_DPF_FUEL_CONSUMPTION_SINCE_LAST_REGEN: 16.57
+  response: 7E805621AC10679
+- expected_values:
+    A5_MQB_DPF_FUEL_CONSUMPTION_SINCE_LAST_REGEN: 16.58
+  response: 7E805621AC1067A
+- expected_values:
+    A5_MQB_DPF_FUEL_CONSUMPTION_SINCE_LAST_REGEN: 16.59
+  response: 7E805621AC1067B
+- expected_values:
+    A5_MQB_DPF_FUEL_CONSUMPTION_SINCE_LAST_REGEN: 16.6
+  response: 7E805621AC1067C

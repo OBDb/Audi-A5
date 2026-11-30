@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221ABA|f=2016-
+test_cases:
+- expected_values:
+    A5_MQB_DPF_DISTANCE_SINCE_LAST_REGEN: 199.8
+  response: 7E805621ABA07CE

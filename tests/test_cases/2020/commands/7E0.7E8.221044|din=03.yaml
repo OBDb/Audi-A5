@@ -6,5 +6,5 @@ test_cases:
     221044
     7E8056210447FFF
 - expected_values:
-    A5_DPF_SFC_T: null
-  response: 7E8056210447FFF
+    A5_DPF_SFC_T: 168.8
+  response: '7E8056210441143'

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2210FF
+test_cases:
+- expected_values:
+    A5_PQ35_INJ_DEV_CYL_1: -0.16
+  response: 7E8056210FFFFF0
+- expected_values:
+    A5_PQ35_INJ_DEV_CYL_1: -0.15
+  response: 7E8056210FFFFF1
+- expected_values:
+    A5_PQ35_INJ_DEV_CYL_1: -0.14
+  response: 7E8056210FFFFF2
+- expected_values:
+    A5_PQ35_INJ_DEV_CYL_1: -0.13
+  response: 7E8056210FFFFF3
+- expected_values:
+    A5_PQ35_INJ_DEV_CYL_1: -0.12
+  response: 7E8056210FFFFF4

@@ -1,0 +1,17 @@
+command_id: 70E.778.225036|fc=1,din=03
+test_cases:
+- expected_values:
+    A5_HUMIDITY_SENS_REL: 47.025
+  response: |-
+    778100C625036006100
+    778215F017A01E300AA
+- expected_values:
+    A5_HUMIDITY_SENS_REL: 45.045
+  response: |-
+    778100C625036006200
+    778215B017A01E900AA
+- expected_values:
+    A5_HUMIDITY_SENS_REL: 44.055
+  response: |-
+    778100C625036006300
+    7782159017901EC00AA
