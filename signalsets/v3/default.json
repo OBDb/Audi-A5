@@ -9,15 +9,15 @@
   "signals": [
     {"id": "A5_REFRIGERANT_P", "path": "Engine", "fmt": { "len": 8, "max": 51, "div": 5, "unit": "bars" }, "name": "Refrigerant pressure"}
   ]},
-{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "2606"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2024 },
+{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "2606"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_CLT_FAN_ACTIVATION_ACT", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "percent" }, "name": "Coolant fan activation, actual value"}
   ]},
-{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "2607"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2024 },
+{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "2607"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_CLT_FAN_ACTIVATION_SPEC", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "percent" }, "name": "Coolant fan activation, specified value"}
   ]},
-{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "2613"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2024 },
+{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "2613"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_INSIDE_T", "path": "Engine", "fmt": { "len": 16, "max": 6503, "min": -50, "div": 10, "add": -50, "unit": "celsius" }, "name": "Inside temperature"}
   ]},
@@ -69,7 +69,7 @@
   "signals": [
     {"id": "A5_FRONT_DEFROST_FLAP_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Front defrost flap air outlet temperature"}
   ]},
-{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "5036"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "cmd": {"22": "5036"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_HUMIDITY_SENS_REL", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 32439, "mul": 99, "div": 200, "unit": "percent" }, "name": "Humidity sensor, relative humidity"}
   ]},
@@ -89,7 +89,7 @@
   "signals": [
     {"id": "A5_DRIVE_SHFT_SPD_SENS", "path": "Movement", "fmt": { "len": 32, "max": 1073741823, "min": -1073741824, "div": 2, "sign": true, "unit": "rpm" }, "name": "Drive shaft speed"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "123A"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "123A"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_BZE_Q_LAD",  "path": "Engine", "fmt": {           "len": 32, "max": 429496729, "div": 10, "unit": "ampereHours" }, "name": "Bze_q_lad"},
     {"id": "A5_BZE_Q_ELAD", "path": "Engine", "fmt": {"bix": 32, "len": 32, "max": 429496729, "div": 10, "unit": "ampereHours" }, "name": "Bze_q_elad"}
@@ -98,7 +98,7 @@
   "signals": [
     {"id": "A5_SSB_VT", "path": "Battery", "fmt": { "len": 8, "max": 36.1, "div": 10, "add": 10.6, "unit": "volts" }, "name": "Start/stop battery target voltage"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A06"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A06"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_12V_BAT_CAP", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "ampereHours" }, "name": "12V battery capacity"}
   ]},
@@ -110,7 +110,7 @@
   "signals": [
     {"id": "A5_SSB_C", "path": "Battery", "fmt": { "len": 32, "max": 2000, "min": -2000, "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"}
   ]},
-{ "hdr": "710", "rax": "77A", "cmd": {"22": "2A0A"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "cmd": {"22": "2A0A"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_SSB_BAT_T", "path": "Trips", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Start/stop battery temperature"}
   ]},
@@ -134,23 +134,23 @@
   "signals": [
     {"id": "A5_SSB_V_REST", "path": "Battery", "fmt": { "len": 8, "max": 34.5, "min": 9, "div": 10, "add": 9, "unit": "volts" }, "name": "Start/stop battery voltage, at rest"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A15"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A15"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ENERGY_BALANCE_LAST", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "ampereHours" }, "name": "Energy balance of last driving cycle"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A17"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A17"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_OVERALL_ENERGY", "path": "Engine", "fmt": { "len": 24, "max": 8808037, "min": -8808038, "mul": 21, "div": 20, "sign": true, "unit": "ampereHours" }, "name": "Overall energy balance"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A18"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A18"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ENTIRE_ENERGY", "path": "Tires", "fmt": { "len": 24, "max": 838860, "min": -838860, "div": 10, "sign": true, "unit": "ampereHours" }, "name": "Entire energy throughput"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A1C"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A1C"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_GEN_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 6562.5, "div": 10, "add": 9, "unit": "amps" }, "name": "Generator current"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A25"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A25"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_BAT_INTERNAL_RES_RAW", "path": "Battery", "fmt": { "len": 8, "max": 51, "div": 5, "unit": "unknown" }, "name": "Battery internal resistance, raw"}
   ]},
@@ -187,7 +187,7 @@
     {"id": "A5_AUX_BAT_AGE_POW",  "path": "Battery", "fmt": {"bix": 168, "len": 8,  "max": 100,                                                              "unit": "percent"     }, "name": "12V battery aging by power"},
     {"id": "A5_AUX_BAT_CAP",      "path": "Battery", "fmt": {"bix": 176, "len": 8,  "max": 100,                                                              "unit": "ampereHours" }, "name": "12V battery adapted capacity"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "4F00"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "4F00"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_GEN_V_ACT", "path": "Battery", "fmt": { "len": 8, "max": 36.1, "div": 10, "add": 10.6, "unit": "volts" }, "name": "Generator voltage, actual"}
   ]},
@@ -195,11 +195,11 @@
   "signals": [
     {"id": "A5_STEER_WHL_T", "path": "Tires", "fmt": { "len": 8, "max": 150, "nullmax": 150, "unit": "celsius" }, "name": "Steering wheel temperature"}
   ]},
-{ "hdr": "713", "rax": "77D", "fcm1": true, "cmd": {"22": "2005"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "713", "rax": "77D", "fcm1": true, "cmd": {"22": "2005"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_P_BRAKE_SERVO_UNIT", "path": "Control", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "unknown" }, "name": "Pressure in brake servo unit"}
   ]},
-{ "hdr": "713", "rax": "77D", "fcm1": true, "cmd": {"22": "2B21"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "713", "rax": "77D", "fcm1": true, "cmd": {"22": "2B21"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_BRAKE_P", "path": "Control", "fmt": { "len": 16, "max": 458.8288, "min": -543.8501, "mul": 152999, "div": 10000000, "add": -42.503, "sign": true, "unit": "bars" }, "name": "Brake pressure"}
   ]},
@@ -211,11 +211,11 @@
   "signals": [
     {"id": "A5_AAT", "path": "Climate", "fmt": { "len": 8, "max": 77.5, "min": -50, "div": 2, "add": -50, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
-{ "hdr": "714", "rax": "77E", "cmd": {"22": "2203"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2024], "from": 2026 },
+{ "hdr": "714", "rax": "77E", "cmd": {"22": "2203"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2021, 2024], "from": 2026 },
   "signals": [
     {"id": "A5_ODO_DASH", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, dash", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "220C"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "220C"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_OUTSIDE_T", "path": "Engine", "fmt": { "len": 8, "max": 77.5, "min": -50, "div": 2, "add": -50, "unit": "celsius" }, "name": "Outside temperature"}
   ]},
@@ -231,7 +231,7 @@
   "signals": [
     {"id": "A5_DTE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance to empty", "suggestedMetric": "fuelRange"}
   ]},
-{ "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "22B8"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "714", "rax": "77E", "fcm1": true, "cmd": {"22": "22B8"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ODO_MILEAGE_HR", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer, mileage, HR", "suggestedMetric": "odometer"}
   ]},
@@ -387,31 +387,31 @@
   "signals": [
     {"id": "A5_PQ35_CAMS_START", "path": "Engine", "fmt": { "len": 16, "max": 6553.4, "min": -6553.6, "div": 5, "sign": true, "unit": "degrees" }, "name": "Camshaft start position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "100C"}, "freq": 30, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "100C"}, "freq": 30, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_FUEL_LVL_2", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level variant"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "100D"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "100D"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "scalar" }, "name": "Current gear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "101A"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "101A"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_A_C_COMPRESSOR_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "A/C compressor torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1023"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1023"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "A5_AC_COMP_TQ", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Air conditioning compressor torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1024"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1024"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_AIR_MASS_1", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "mul": 1000, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Air mass meter 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1026"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1026"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_MQB_MAF_1_B1_RAW", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "mul": 1000, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Mass airflow sensor 1 bank 1 raw value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "102A"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "102A"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_ACCEL_PEDAL_SENS_1_V", "path": "Battery", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "millivolts" }, "name": "Accelerator pedal, sensor 1 voltage"}
   ]},
@@ -427,23 +427,23 @@
   "signals": [
     {"id": "A5_GEN_LOAD_SIG", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "percent" }, "name": "Generator load signal"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "103C"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "103C"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "A5_MQB_INT_MAN_P", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Intake manifold pressure calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "1044"}, "freq": 300, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "1044"}, "freq": 300, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_DPF_SFC_T", "path": "Engine", "fmt": { "len": 16, "max": 3003.6, "min": -273.1, "div": 10, "add": -273.1, "nullmax": 3003.6, "unit": "celsius" }, "name": "Diesel particulate filter surface temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1047"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1047"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_ENG_TRQ", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "104B"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "104B"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_AC_COMP_TRQ", "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Air conditioning compressor torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "104C"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "104C"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_AIR_MASS_SPEC", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "unknown" }, "name": "Air mass, specified value"}
   ]},
@@ -451,7 +451,7 @@
   "signals": [
     {"id": "A5_CHG_AIR_P_ACT", "path": "Battery", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Charge air pressure, actual value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1057"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1057"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_CHG_P", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "bars" }, "name": "Boost pressure"}
   ]},
@@ -459,11 +459,11 @@
   "signals": [
     {"id": "A5_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery voltage, raw count"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "105C"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "105C"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_GEN_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "Generator load"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "105E"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "105E"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_BAT_V_2", "path": "Battery", "fmt": { "len": 16, "max": 20, "div": 50, "nullmin": 0, "nullmax": 20, "unit": "volts" }, "name": "Battery voltage variant"}
   ]},
@@ -471,11 +471,11 @@
   "signals": [
     {"id": "A5_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 16, "max": 600, "min": -460, "mul": 9, "div": 50, "add": -460, "nullmax": 600, "unit": "fahrenheit" }, "name": "Cylinder head temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1069"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1069"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_ENG_START_QTY", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Engine start quantity"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "106B"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "106B"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_LIM_TRQ", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Torque limit"}
   ]},
@@ -487,7 +487,7 @@
   "signals": [
     {"id": "A5_ENG_TQ_LIM", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Engine torque limitation"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1092"}, "freq": 0.25, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1092"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_CAM_SPD", "path": "Movement", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Camshaft speed"}
   ]},
@@ -519,7 +519,7 @@
   "signals": [
     {"id": "A5_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10C2"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10C2"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_EGR_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Exhaust gas recirculation valve duty"}
   ]},
@@ -527,19 +527,19 @@
   "signals": [
     {"id": "A5_ACCEL", "path": "Movement", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Acceleration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D0"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D0"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_1_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D1"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D1"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_3_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D2"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D2"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_3_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D3"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D3"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_INJ_2_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 1"}
   ]},
@@ -551,19 +551,19 @@
   "signals": [
     {"id": "A5_LAMBDA_ACT", "path": "Engine", "fmt": { "len": 16, "max": 7.9997, "min": -7.9999, "mul": 12207, "div": 50000000, "sign": true, "unit": "scalar" }, "name": "Lambda, actual value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D6"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D6"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_INJ_1_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D7"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2013, 2014, 2015, 2016], "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D7"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_INJ_4_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.63, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4, rail pressure calibration point 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D8"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D8"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_4_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D9"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10D9"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_2_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 2"}
   ]},
@@ -575,19 +575,19 @@
   "signals": [
     {"id": "A5_INJ_5_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.63, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 5, rail pressure calibration point 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DC"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DC"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_1_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DD"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DD"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_3_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DE"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DE"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_4_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DF"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10DF"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_2_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63, "min": -1.6384, "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 3"}
   ]},
@@ -599,15 +599,15 @@
   "signals": [
     {"id": "A5_OPEN_CAM_ANG_QTY", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Open camshaft angle at quantity control valve"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E2"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E2"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_WEAR_IDX", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "meters" }, "name": "Wear index"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E3"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E3"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_TRQ_RED_EXH_T", "path": "Engine", "fmt": { "len": 16, "max": 3.276, "min": -3.2768, "div": 10000, "sign": true, "unit": "scalar" }, "name": "Torque reduction due to exhaust temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E4"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E4"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_REG_FACTOR", "path": "Engine", "fmt": { "len": 16, "max": 3.276, "div": 10000, "sign": true, "unit": "percent" }, "name": "Regulation factor total"}
   ]},
@@ -615,7 +615,7 @@
   "signals": [
     {"id": "A5_IGNITION_TIMING_ANGLE_RETARD_C4", "path": "Engine", "fmt": { "len": 16, "max": 24575.25, "min": -24576, "mul": 75, "div": 100, "sign": true, "unit": "degrees" }, "name": "Ignition timing angle retard, cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "10E6"}, "freq": 5, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2013, 2014, 2015, 2016], "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "10E6"}, "freq": 5, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_EOT", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -60, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
@@ -627,7 +627,7 @@
   "signals": [
     {"id": "A5_MAX_FILLING_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1.96, "mul": 3, "div": 100000, "unit": "scalar" }, "name": "Maximum filling correction factor from knock control"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F1"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F1"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_DPF_DIFF_P_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter differential pressure offset"}
   ]},
@@ -663,7 +663,7 @@
   "signals": [
     {"id": "A5_EARLY_DPF_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 1200, "div": 10, "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F9"}, "freq": 5, "filter": { "from": 2013 }, "dbgfilter": { "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F9"}, "freq": 5, "filter": { "from": 2013 }, "dbgfilter": { "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_DPF_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 1200, "min": -40, "div": 10, "add": -273.1, "nullmin": -40, "nullmax": 1200, "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
   ]},
@@ -671,23 +671,23 @@
   "signals": [
     {"id": "A5_MIS_2", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfires, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10FB"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10FB"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_EXH_GAS_T_1", "path": "Engine", "fmt": { "len": 16, "max": 3003.6, "min": -40, "div": 10, "add": -273.1, "sign": true, "nullmin": -40, "unit": "celsius" }, "name": "Exhaust gas temperature sensor 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10FF"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10FF"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_DEV_CYL_1", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Injection amount deviation cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1100"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1100"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_DEV_CYL_3", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Injection amount deviation cylinder 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1104"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1104"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_DEV_CYL_4", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Injection amount deviation cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1105"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1105"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INJ_DEV_CYL_2", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Injection amount deviation cylinder 2"}
   ]},
@@ -715,15 +715,15 @@
   "signals": [
     {"id": "A5_LONG_TERM_FUEL_TRIM", "path": "Fuel", "fmt": { "len": 16, "max": 1638, "min": -1638, "div": 20, "sign": true, "unit": "percent" }, "name": "Long term fuel trim at idle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1111"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1111"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_RAD_COOL_T_CMD", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "nullmin": -273.1, "unit": "celsius" }, "name": "Radiator outlet coolant temperature commanded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1114"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1114"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_COOL_FAN_2_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Coolant fan 2 duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1116"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1116"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_COOL_FAN_1_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Coolant fan 1 duty cycle"}
   ]},
@@ -731,7 +731,7 @@
   "signals": [
     {"id": "A5_BOOST_P_TGT", "path": "Engine", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "unknown" }, "name": "Boost pressure, target"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "111A"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "111A"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_FUEL_FLOW", "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "liters" }, "name": "Fuel flow rate", "suggestedMetric": "fuelRate"}
   ]},
@@ -747,7 +747,7 @@
   "signals": [
     {"id": "A5_BOOST_P_ACT", "path": "Engine", "fmt": { "len": 16, "max": 5242, "mul": 2, "div": 25, "unit": "unknown" }, "name": "Boost pressure, actual"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "111F"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "111F"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_PREHEAT_T", "path": "Engine", "fmt": { "len": 16, "max": 3276700, "min": -3276800, "mul": 100, "sign": true, "unit": "milliseconds" }, "name": "Glow plug preheat time"}
   ]},
@@ -771,15 +771,15 @@
   "signals": [
     {"id": "A5_CAM_ADPT_EXH_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 719.97, "min": -720, "mul": 360, "div": 16384, "sign": true, "unit": "degrees" }, "name": "Camshaft adaptation, exhaust bank 1, phase position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1129"}, "freq": 3600, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1129"}, "freq": 3600, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_COMPRESSION_TEST_CYL_1", "path": "Engine", "fmt": { "len": 16, "max": 16383.5, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Compression test cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "112A"}, "freq": 3600, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "112A"}, "freq": 3600, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_COMP_TEST_CYL_2", "path": "Engine", "fmt": { "len": 16, "max": 16383.5, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Compression test cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "112B"}, "freq": 3600, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "112B"}, "freq": 3600, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2015, 2016, 2017, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_COMP_TEST_CYL_3", "path": "Engine", "fmt": { "len": 16, "max": 16383.5, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Compression test cylinder 3"}
   ]},
@@ -787,7 +787,7 @@
   "signals": [
     {"id": "A5_ACT", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Turbine actuator 1 bank 1: activation"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1131"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1131"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_3_START", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Post-injection 3 start position"}
   ]},
@@ -823,11 +823,11 @@
   "signals": [
     {"id": "A5_MISFIRES_1000REV_C1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfires / 1000 revolutions, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1148"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1148"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_FUEL_METER", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Fuel metering valve position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1149"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1149"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_BOOST_P_CMD", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Boost pressure commanded"}
   ]},
@@ -903,11 +903,11 @@
   "signals": [
     {"id": "A5_PQ35_SRV_REGEN_DUR", "path": "Battery", "fmt": { "len": 32, "max": 715827, "div": 6000, "nullmax": 715827, "unit": "minutes" }, "name": "Service regeneration current duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1169"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1169"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_FUEL_P_HIGH", "path": "Fuel", "fmt": { "len": 16, "max": 3276700, "min": -3276800, "mul": 100, "sign": true, "unit": "unknown" }, "name": "High pressure fuel pressure actual"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "116A"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "116A"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_FUEL_P_HIGH_CMD", "path": "Fuel", "fmt": { "len": 16, "max": 3276700, "min": -3276800, "mul": 100, "sign": true, "unit": "unknown" }, "name": "High pressure fuel pressure commanded"}
   ]},
@@ -923,15 +923,15 @@
   "signals": [
     {"id": "A5_PQ35_TURB_ACT_1_B1", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Turbine actuator 1 bank 1 activation"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "1181"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "1181"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_CHG_ADJUSTER_OUTPUT", "path": "Battery", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "percent" }, "name": "Charge adjuster output stage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1184"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1184"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018], "from": 2021 },
   "signals": [
     {"id": "A5_PSN_EDGE_REL_AD_CAM_1", "path": "Engine", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "degrees" }, "name": "PSN_EDGE_REL_AD_CAM_SAVE_EX_1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1185"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1185"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018], "from": 2021 },
   "signals": [
     {"id": "A5_PSN_EDGE_REL_AD_CAM_2", "path": "Engine", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "degrees" }, "name": "PSN_EDGE_REL_AD_CAM_SAVE_EX_2"}
   ]},
@@ -947,7 +947,7 @@
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_3", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118B"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118B"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_4", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 4"}
   ]},
@@ -967,11 +967,11 @@
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_8", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 8"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11A6"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11A6"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_LIM_ACCEL_PED", "path": "Movement", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Accelerator pedal limit"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11B2"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11B2"}, "freq": 5, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_DPF_IN_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "nullmin": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter inlet temperature"}
   ]},
@@ -983,7 +983,7 @@
   "signals": [
     {"id": "A5_AIR_LEAKAGE", "path": "Engine", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "unknown" }, "name": "Air leakage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11B9"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11B9"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_OIL_P_VLV_SWITCH", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Oil pressure valve switch, control"}
   ]},
@@ -995,7 +995,7 @@
   "signals": [
     {"id": "A5_OIL_CRIT", "path": "Fluids", "fmt": { "len": 16, "max": 26.2, "div": 2500, "unit": "centimeters" }, "name": "Oil level, critical"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BC"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BC"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_OIL_LVL", "path": "Engine", "fmt": { "len": 16, "max": 131.068, "min": -131.072, "div": 250, "sign": true, "unit": "millimeters" }, "name": "Engine oil level"}
   ]},
@@ -1003,11 +1003,11 @@
   "signals": [
     {"id": "A5_OIL_LEVEL_WARN", "path": "Fluids", "fmt": { "len": 16, "max": 26.2, "div": 2500, "unit": "centimeters" }, "name": "Oil level warning threshold"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BE"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018, 2020], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BE"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2022 },
   "signals": [
     {"id": "A5_EOT_V2", "path": "Engine", "fmt": { "len": 16, "max": 500, "min": -40, "div": 10, "add": -273.1, "nullmin": -40, "nullmax": 500, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BF"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BF"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2011, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_FUEL_P_REG", "path": "Fuel", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Fuel pressure regulator position"}
   ]},
@@ -1027,11 +1027,11 @@
   "signals": [
     {"id": "A5_OIL_MIN", "path": "Fluids", "fmt": { "len": 16, "max": 262, "div": 250, "unit": "centimeters" }, "name": "Oil level, minimum"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11C8"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11C8"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_LOW_FUEL_P_ACT", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilopascal" }, "name": "Low fuel pressure, actual"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11C9"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11C9"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_FUEL_PMP_ADPT", "path": "Fuel", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "kilopascal" }, "name": "Fuel pump adaptation"}
   ]},
@@ -1039,7 +1039,7 @@
   "signals": [
     {"id": "A5_BOOST_REGULATOR_FEEDBACK", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Boost regulator feedback"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11CD"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11CD"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021] },
   "signals": [
     {"id": "A5_TCO_1_SYS", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 256, "nullmin": 0, "unit": "celsius" }, "name": "TCO_1_SYS"}
   ]},
@@ -1055,7 +1055,7 @@
   "signals": [
     {"id": "A5_BRAKE_BOOSTER_P", "path": "Control", "fmt": { "len": 16, "max": 2559, "mul": 19531, "div": 500000, "unit": "unknown" }, "name": "Brake booster pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11D0"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11D0"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "A5_TCO_1_ST", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "TCO_1_ST"}
   ]},
@@ -1079,19 +1079,19 @@
   "signals": [
     {"id": "A5_MQB_DPF_EXH_VOL", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "mul": 1000, "div": 10000, "sign": true, "unit": "scalar" }, "name": "Diesel particulate filter exhaust gas flow volume"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F1"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F1"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_TRANS_IN_SPD", "path": "Movement", "fmt": { "len": 16, "max": 10000, "min": -16384, "div": 2, "sign": true, "nullmax": 10000, "unit": "rpm" }, "name": "Transmission input shaft speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F2"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F2"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_MAIN_INJ_START", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Main injection start position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F3"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F3"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_2_START", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Post-injection 2 start position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F4"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11F4"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_1_START", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Post-injection 1 start position"}
   ]},
@@ -1103,7 +1103,7 @@
   "signals": [
     {"id": "A5_EA888B_BOOST_P_CTRL_0", "path": "Engine", "fmt": { "len": 8, "max": 356.87, "min": -359.68, "mul": 281, "div": 100, "sign": true, "unit": "unknown" }, "name": "Ea888b boost pressure control, adaptation value 0"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1200"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1200"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_EA888B_BOOST_P_CTRL_1", "path": "Engine", "fmt": { "len": 8, "max": 356.87, "min": -359.68, "mul": 281, "div": 100, "sign": true, "unit": "unknown" }, "name": "Ea888b boost pressure control, adaptation value 1"}
   ]},
@@ -1143,7 +1143,7 @@
   "signals": [
     {"id": "A5_TQ_LOSS_ADPT_GEAR", "path": "Transmission", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Torque loss adaptation, gear engaged"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1225"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1225"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_TQ_LOSS_ADPT_IDLE", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Torque loss adaptation at idle"}
   ]},
@@ -1179,11 +1179,11 @@
   "signals": [
     {"id": "A5_PQ35_THROT_VALVE_ADAPT", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Throttle valve adapter position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12FE"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12FE"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_CAMS_ADAPT_PHASE_1", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Intake camshaft adaptation unit 1 phase length"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1301"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1301"}, "freq": 1, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_LIM_SMOKE", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Smoke limit"}
   ]},
@@ -1195,11 +1195,11 @@
   "signals": [
     {"id": "A5_FUEL_MASS_REQ_P_CTL", "path": "Fuel", "fmt": { "len": 16, "max": 694, "min": -694, "mul": 10597, "div": 500000, "sign": true, "unit": "unknown" }, "name": "Fuel mass request, proportional controller"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1313"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1313"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_EGR_VALVE_2_B1_FLOW", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "mul": 1000, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Exhaust gas recirculation valve 2 bank 1 mass flow"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "133B"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "133B"}, "freq": 0.25, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_CAMS_SPD", "path": "Movement", "fmt": { "len": 16, "max": 9830.1, "min": -9830.4, "mul": 0.3, "sign": true, "unit": "rpm" }, "name": "Camshaft speed"}
   ]},
@@ -1219,7 +1219,7 @@
   "signals": [
     {"id": "A5_PQ35_REGEN_DUR", "path": "Engine.DPF", "fmt": { "len": 32, "max": 4294967295, "nullmax": 4294967295, "unit": "minutes" }, "name": "Regeneration duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1354"}, "freq": 30, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1354"}, "freq": 30, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2013, 2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_SOOT_IDX", "path": "Engine.DPF", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "meters" }, "name": "Soot index"}
   ]},
@@ -1239,7 +1239,7 @@
   "signals": [
     {"id": "A5_PQ35_IGN_ANG_CYL", "path": "Battery", "fmt": { "len": 8, "max": 60, "min": -35.625, "mul": 0.375, "add": -35.625, "unit": "newtonMeters" }, "name": "Ignition angle current cylinder"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "137C"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "137C"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_DPF_REGEN_CANCEL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Diesel particulate filter regeneration cancel conditions"}
   ]},
@@ -1251,11 +1251,11 @@
   "signals": [
     {"id": "A5_KNOCK_SENS_V_CYL_6", "path": "Battery", "fmt": { "len": 16, "max": 4.99, "mul": 0.000076294, "unit": "volts" }, "name": "Knock sensor voltage:, cylinder 6"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "13FC"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "13FC"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_KNOCK_SENS_V_CYL_2", "path": "Battery", "fmt": { "len": 16, "max": 4.99, "mul": 0.000076294, "unit": "volts" }, "name": "Knock sensor voltage:, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "13FD"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "13FD"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_KNOCK_SENS_V_CYL_5", "path": "Battery", "fmt": { "len": 16, "max": 4.99, "mul": 0.000076294, "unit": "volts" }, "name": "Knock sensor voltage:, cylinder 5"}
   ]},
@@ -1315,11 +1315,11 @@
   "signals": [
     {"id": "A5_MIS_PER_1000_RPM_ALL", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfires per 1000 rpm, all cylinders"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14C7"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14C7"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_PRE_INJ_1_START", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Pre-injection 1 start position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14C8"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14C8"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_PRE_INJ_2_START", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Pre-injection 2 start"}
   ]},
@@ -1327,35 +1327,35 @@
   "signals": [
     {"id": "A5_GEAR_V2", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear", "suggestedMetric": "gear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CC"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CC"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_1_DURATION", "path": "Engine", "fmt": { "len": 16, "max": 13.1068, "min": -13.1072, "mul": 0.4, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Post-injection 1 duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CD"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CD"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_2_DURATION", "path": "Engine", "fmt": { "len": 16, "max": 13.1068, "min": -13.1072, "mul": 0.4, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Post-injection 2 duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CE"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CE"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_3_ACTIVATION_DURATION", "path": "Engine", "fmt": { "len": 16, "max": 13.1068, "min": -13.1072, "mul": 0.4, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Post-injection 3 activation duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CF"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CF"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_MAIN_INJ_DURATION", "path": "Engine", "fmt": { "len": 16, "max": 13.1068, "min": -13.1072, "mul": 0.4, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Main injection duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14D0"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14D0"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_PRE_INJ_1_DURATION", "path": "Engine", "fmt": { "len": 16, "max": 13.1068, "min": -13.1072, "mul": 0.4, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Pre-injection 1 duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14D1"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14D1"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_PRE_INJ_2_DURATION", "path": "Engine", "fmt": { "len": 16, "max": 13.1068, "min": -13.1072, "mul": 0.4, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Pre-injection 2 duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "14F5"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "14F5"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "A5_PQ35_DIFF_P", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Differential pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14F7"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14F7"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_EXHAUST_GAS_T_SENSOR_2", "path": "Engine", "fmt": { "len": 16, "max": 3003.6, "min": -273.1, "div": 10, "add": -273.1, "sign": true, "nullmin": -273.1, "unit": "celsius" }, "name": "Exhaust gas temperature sensor 2"}
   ]},
@@ -1363,7 +1363,7 @@
   "signals": [
     {"id": "A5_AAT_V1", "path": "Engine", "fmt": { "len": 16, "max": 11336.3, "min": -460, "mul": 0.18, "add": -460, "nullmin": -460, "unit": "fahrenheit" }, "name": "Ambient air temperature, v1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "14F9"}, "freq": 3600, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "14F9"}, "freq": 3600, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Main cat oxygen storage capacity age correction factor"}
   ]},
@@ -1379,7 +1379,7 @@
   "signals": [
     {"id": "A5_CAT_T_CALC", "path": "Engine", "fmt": { "len": 8, "max": 1225, "min": -50, "mul": 5, "add": -50, "unit": "celsius" }, "name": "Catalyst temperature, calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1526"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1526"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_NOX_CONC_BEHIND_TURBO", "path": "Battery", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Calculated nitrogen oxide concentration behind turbocharger"}
   ]},
@@ -1387,11 +1387,11 @@
   "signals": [
     {"id": "A5_DPF_STATISTICS_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter statistics current avg. temperature after DPF"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "15AA"}, "freq": 0.25, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "15AA"}, "freq": 0.25, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_SELECTED_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Selected gear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "15B8"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "15B8"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_DIFF_P_DYNAMIC_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter differential pressure, dynamic offset"}
   ]},
@@ -1403,15 +1403,15 @@
   "signals": [
     {"id": "A5_PQ35_RADIATOR_OUTPUT_COOLANT_T_ACTUAL", "path": "Engine", "fmt": { "len": 16, "max": 300, "min": -273.1, "div": 10, "add": -273.1, "nullmax": 300, "unit": "celsius" }, "name": "Radiator output coolant temp: actual"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "1628"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "1628"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_INTERCOOLER_AIR_OUTPUT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Intercooler air output temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "162D"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "162D"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_FUEL_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "162F"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "162F"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_AIR_P_SENSOR_RAW_VALUE", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter air pressure sensor, raw"}
   ]},
@@ -1423,15 +1423,15 @@
   "signals": [
     {"id": "A5_EOT_MEAS", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.1, "nullmin": -273, "unit": "celsius" }, "name": "Engine oil temperature measured value", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "163B"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "163B"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_2_QTY_SPEC", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Post injection 2: quantity specified value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "163C"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "163C"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_1_QTY_SPEC", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Post injection 1: quantity specified value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1644"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1644"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_LATERAL_ACCEL", "path": "Movement", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Lateral acceleration", "suggestedMetric": "lateralAcceleration"}
   ]},
@@ -1443,7 +1443,7 @@
   "signals": [
     {"id": "A5_EXH_GAS_T_S4_B2", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Exhaust gas temperature, sensor 4 bank 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "167D"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "167D"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_POST_INJ_3_QTY_SPEC", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Post injection 3: quantity specified value"}
   ]},
@@ -1455,11 +1455,11 @@
   "signals": [
     {"id": "A5_HEATER_CIRCULATION", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "Heater circulation pump, nominal value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "16A9"}, "freq": 30, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "16A9"}, "freq": 30, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_ODO_2", "path": "Trips", "fmt": { "len": 32, "max": 4294967295, "nullmax": 4294967295, "unit": "kilometers" }, "name": "Odometer, alternate", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "16F4"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "16F4"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_PISTON_COOLING", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Piston cooling nozzles, control"}
   ]},
@@ -1495,7 +1495,7 @@
   "signals": [
     {"id": "A5_OIL_ASH_LIM", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Oil ash limit"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1798"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018, 2020] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1798"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018] },
   "signals": [
     {"id": "A5_MQB_CHARGE_AIR_T_TUBROCHARGER_OUTLET_CALCULATED", "path": "Battery", "fmt": { "len": 16, "max": 3003.6, "min": -273.1, "mul": 1000, "div": 10000, "add": -273.1, "sign": true, "nullmin": -273.1, "unit": "celsius" }, "name": "Charge air temp at the turbocharger outlet, calculated"}
   ]},
@@ -1507,135 +1507,135 @@
   "signals": [
     {"id": "A5_PQ35_ENGINE_OIL_T_2", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "nullmin": -273.1, "unit": "celsius" }, "name": "Engine oil temperature 2", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "17F4"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "17F4"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "A5_LOW_P_EGR_CLOSING", "path": "Engine", "fmt": { "len": 16, "max": 100, "min": -699, "mul": -25, "div": 2048, "add": 100, "unit": "percent" }, "name": "Low pressure EGR closing"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1813"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1813"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_EGR_VALVE_1_B1_MASS_I_SPEC", "path": "Battery", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "mul": 1000, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Exhaust gas recirculation valve 1, B1, mass current: specified value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1814"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1814"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_EGR_VALVE_2_B1_MASS_I_SPEC", "path": "Battery", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "mul": 1000, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Exhaust gas recirculation valve 2, B1, mass current: specified value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "181A"}, "freq": 0.25, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "181A"}, "freq": 0.25, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_BOOST_P_BEFORE_THROTTLE_CALCULATED_ACT", "path": "Engine", "fmt": { "len": 16, "max": 81917500, "min": -81920000, "mul": 2500, "sign": true, "unit": "unknown" }, "name": "Boost press before throttle: calculated actual value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "18BB"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "18BB"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_UNBURNED_FUEL_CALCULATED", "path": "Engine.DPF", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Diesel particulate filter unburned fuel calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "18D0"}, "freq": 0.25, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "18D0"}, "freq": 0.25, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_BRAKE_P", "path": "Control", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Brake pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "195D"}, "freq": 0.25, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "195D"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019], "from": 2021 },
   "signals": [
     {"id": "A5_BRAKE_P_7E0", "path": "Control", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Brake pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "197C"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "197C"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_FUEL_FILTER_WATER_LEVEL_SENSOR_1", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel filter: water level sensor 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABA"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABA"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_DISTANCE_SINCE_LAST_REGEN", "path": "Engine.DPF", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometers" }, "name": "Diesel particulate filter, distance since last regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABB"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABB"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_CHARGE_LIMIT_SERVICE_REGEN_WHILE_DRIVING", "path": "Engine.DPF", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "unknown" }, "name": "Diesel particulate filter, charge limit for service regeneration while driving"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABC"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABC"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_CHARGE_LIMIT_OVER_CHARGE", "path": "Engine.DPF", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter, charge limit over-charge"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABD"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABD"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_OIL_ASH_MASS", "path": "Engine", "fmt": { "len": 32, "max": 512, "mul": 0.0011921, "div": 10000, "unit": "unknown" }, "name": "Diesel particulate filter oil ash mass"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABE"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABE"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_SOOT_MASS_MEASURED", "path": "Engine.DPF", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter soot mass measured"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABF"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ABF"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_ASH_LOAD_LIMIT", "path": "Engine.DPF", "fmt": { "len": 16, "max": 511.992, "mul": 78.125, "div": 10000, "unit": "unknown" }, "name": "Diesel particulate filter ash load limit"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC0"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC0"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_REGEN_TIME_COUNTER", "path": "Engine.DPF", "fmt": { "len": 16, "max": 41942.4, "mul": 6400, "div": 10000, "unit": "seconds" }, "name": "Diesel particulate filter regeneration time counter"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC1"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC1"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_FUEL_CONSUMPTION_SINCE_LAST_REGEN", "path": "Engine.DPF", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "liters" }, "name": "Diesel particulate filter fuel consumption since last regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC2"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC2"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_FIELD_REGEN_REQUEST", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter field regeneration request"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC3"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC3"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_TIME_SINCE_LAST_REGEN", "path": "Engine.DPF", "fmt": { "len": 16, "max": 127.998, "mul": 127.998, "div": 65535, "unit": "hours" }, "name": "Diesel particulate filter time since last regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC4"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC4"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_SERVICE_REGEN_I_DURATION", "path": "Engine.DPF", "fmt": { "len": 16, "max": 41942.4, "mul": 6400, "div": 10000, "unit": "seconds" }, "name": "Diesel particulate filter service regeneration current duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC5"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC5"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_REGEN_REQUEST", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter statistics regeneration request"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC7"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC7"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_EXHAUST_T_REGULATION_AVERAGE_VALUE", "path": "Engine.DPF", "fmt": { "len": 8, "max": 1.98, "min": -1.99, "mul": 1.98, "div": 127, "sign": true, "unit": "scalar" }, "name": "Diesel particulate filter statistics exhaust temperature regulation average value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC8"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC8"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_REGEN_BLOCKED_STATUS", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter statistics regeneration blocked status"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC9"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AC9"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_NUMBER_INTERRUPTED_REGENS", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter statistics number of interrupted regenerations"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACA"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACA"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_ERROR_STATUS", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter statistics error status"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACB"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACB"}, "freq": 30, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_ROUTE_IN_CHARGE_CYCLE", "path": "Engine.DPF", "fmt": { "len": 8, "max": 2040, "mul": 800, "div": 100, "unit": "kilometers" }, "name": "Diesel particulate filter statistics route in charge cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACC"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACC"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_AVERAGE_DRIVE_CYCLE_TIME_DURING_CHARGE_CYCLE", "path": "Engine.DPF", "fmt": { "len": 8, "max": 4080, "mul": 1600, "div": 100, "unit": "seconds" }, "name": "Diesel particulate filter statistics average drive cycle time during charge cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACD"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACD"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_REGEN_TIME", "path": "Engine.DPF", "fmt": { "len": 8, "max": 16320, "mul": 6400, "div": 100, "unit": "seconds" }, "name": "Diesel particulate filter statistics regeneration time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACE"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1ACE"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_STATISTICS_REGEN_TIME_SLICE_NOT_POSS_IN_CHARGE_CYCLE", "path": "Engine.DPF", "fmt": { "len": 8, "max": 0.498, "mul": 0.498, "div": 255, "unit": "scalar" }, "name": "Diesel particulate filter statistics regeneration time slice not possible in charge cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD2"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD2"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_REGEN_RELEASE_REQUIREMENT", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter regeneration release requirement"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD3"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD3"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_REGEN_LEVEL_I", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter regeneration level current"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD4"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD4"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_REGEN_STATUS", "path": "Engine.DPF", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Diesel particulate filter regeneration status"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD5"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD5"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_INLET_LAMBDA_VALUE", "path": "Engine.DPF", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "mul": 10, "div": 10000, "sign": true, "unit": "scalar" }, "name": "Diesel particulate filter inlet lambda value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD7"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1AD7"}, "freq": 5, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_EXH_TEMP_CTRL_AFTER_CAT_MODEL_ERR", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Exhaust temperature control downstream oxidation catalyst filtered model error"}
   ]},
@@ -1691,7 +1691,7 @@
   "signals": [
     {"id": "A5_PQ35_FUEL_LEVEL_7E0_2206", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2609"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2609"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2018, "from": 2021 },
   "signals": [
     {"id": "A5_MQB_DPF_SOOT_MASS_CALCULATED", "path": "Engine.DPF", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter soot mass calculated"}
   ]},
@@ -1875,11 +1875,11 @@
     {"id": "A5_EARLY_IGN_CNT_CYL_SUPPRESS_GLOW_3", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Early ignition counter, cylinder suppress glow ignition, cylinder 3"},
     {"id": "A5_EARLY_IGN_CNT_CYL_SUPPRESS_GLOW_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Early ignition counter, cylinder suppress glow ignition, cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "58D1"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "58D1"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ENG_OIL_LEVEL", "path": "Engine", "fmt": {"bix": 64, "len": 16, "max": 100, "min": -327.68, "div": 100, "sign": true, "unit": "percent" }, "name": "Engine oil level current value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40C"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40C"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_RPM", "path": "Movement", "fmt": { "len": 16, "max": 7000, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
   ]},
@@ -1907,7 +1907,7 @@
   "signals": [
     {"id": "A5_CLR_DIST", "path": "DTCs", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance traveled since dtcs cleared"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F433"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F433"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_BARO", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
   ]},
@@ -1919,23 +1919,23 @@
   "signals": [
     {"id": "A5_VPWR", "path": "Battery", "fmt": { "len": 16, "max": 65, "div": 1000, "unit": "volts" }, "name": "Control module voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F446"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F446"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_AAT_7E0", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F449"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F449"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ACCEL_PEDAL_POS_1", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F44A"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F44A"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ACCEL_PEDAL_POS_2", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "F469"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2020 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "F469"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1", "path": "Engine.EGR", "fmt": {"bix": 8, "len": 8, "max": 100, "sign": true, "unit": "percent" }, "name": "High press EGR closing v1"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0301"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0301"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_CTRL_MODULE_T_7E1", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Control module temperature"}
   ]},
@@ -1978,7 +1978,7 @@
   "signals": [
     {"id": "A5_TIRE_RL_SPD_V3", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1005"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1005"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_VSS_ESP", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed ESP", "suggestedMetric": "speed"}
   ]},
@@ -2042,11 +2042,11 @@
   "signals": [
     {"id": "A5_TCM_DRAG_TQ", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "newtonMeters" }, "name": "Transmission drag torque"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1022"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1022"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_TCM_TQ_LOSSES", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "newtonMeters" }, "name": "Transmission torque losses"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1024"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1024"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_CURRENT_N215_P_CTRL_1", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "milliamps" }, "name": "Current N215 pressure control valve 1"}
   ]},
@@ -2078,7 +2078,7 @@
   "signals": [
     {"id": "A5_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Pressure supply actual pressure analog digital value"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "102E"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "102E"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_M009_DES_SOLENOID_10", "path": "Engine", "fmt": {          "len": 1, "max": 1, "unit": "offon" }, "name": "M009, desired solenoid out 10"},
     {"id": "A5_M009_DES_SOLENOID_11", "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "M009, desired solenoid out 11"},
@@ -2086,7 +2086,7 @@
     {"id": "A5_M009_DES_SOLENOID_13", "path": "Engine", "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "M009, desired solenoid out 13"},
     {"id": "A5_M009_DES_SOLENOID_14", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "offon" }, "name": "M009, desired solenoid out 14"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1033"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1033"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_TIME_SINCE_SHIFT", "path": "Transmission", "fmt": { "len": 8, "max": 7650, "mul": 30, "unit": "milliseconds" }, "name": "Time since shift"}
   ]},
@@ -2098,7 +2098,7 @@
   "signals": [
     {"id": "A5_TIME_AFTERRUN", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Time in after-run"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "103B"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "103B"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_TIME_SINCE_RESET", "path": "Engine", "fmt": { "len": 8, "max": 7650, "mul": 30, "unit": "milliseconds" }, "name": "Time since reset"}
   ]},
@@ -2142,23 +2142,23 @@
   "signals": [
     {"id": "A5_PQ35_CLUTCH_1_CHAR_CURVE_SHIFT", "path": "Transmission", "fmt": { "len": 16, "blsb": true, "max": 32.111, "min": -32.11, "mul": 9.8, "div": 10000, "sign": true, "unit": "millimeters" }, "name": "Clutch 1 characteristic curve shift"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1064"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1064"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ANALYSIS_CLU_1_MAX_T", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Analysis, clutch 1, maximum temperature, raw"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1065"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1065"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_CLU_1_T_TIME_RANGE_0", "path": "Trips", "fmt": { "len": 16, "blsb": true, "max": 1310.7, "div": 50, "unit": "seconds" }, "name": "Clutch 1 temperature time in range 0"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1066"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1066"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ANALYSIS_CLU_1_T_1", "path": "Trips", "fmt": { "len": 16, "blsb": true, "max": 1310.7, "div": 50, "unit": "seconds" }, "name": "Analysis, clutch 1 temperature time in range 1"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1067"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1067"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ANALYSIS_CLU_1_T_2", "path": "Trips", "fmt": { "len": 16, "blsb": true, "max": 1310.7, "div": 50, "unit": "seconds" }, "name": "Analysis, clutch 1 temperature time in range 2"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "106A"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "106A"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_RESERVE_TQ", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "newtonMeters" }, "name": "Reserve torque"}
   ]},
@@ -2292,19 +2292,19 @@
     {"id": "A5_PQ35_CLUTCH_1_MAXIMUM_T", "path": "Engine", "fmt": {           "len": 16, "blsb": true, "max": 65535, "nullmax": 65535, "unit": "celsius" }, "name": "Clutch #1 maximum temperature"},
     {"id": "A5_PQ35_CLUTCH_2_MAXIMUM_T", "path": "Engine", "fmt": {"bix": 16, "len": 16, "blsb": true, "max": 65535, "nullmax": 65535, "unit": "celsius" }, "name": "Clutch #2 maximum temperature"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1120"}, "freq": 3600, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1120"}, "freq": 3600, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_CLU_1_LO_ADPT_POINT", "path": "Transmission", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "bars" }, "name": "Clutch 1 lower adaptation point"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1121"}, "freq": 3600, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1121"}, "freq": 3600, "dbgfilter": { "to": 2018, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_CLU_2_LO_ADPT_POINT", "path": "Transmission", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "bars" }, "name": "Clutch 2 lower adaptation point"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1124"}, "freq": 3600, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1124"}, "freq": 3600, "dbgfilter": { "to": 2018, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_CLU_1_HI_ADPT_POINT", "path": "Transmission", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "bars" }, "name": "Clutch 1 upper adaptation point"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1125"}, "freq": 3600, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1125"}, "freq": 3600, "dbgfilter": { "to": 2018, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_CLU_2_HI_ADPT_POINT", "path": "Transmission", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "bars" }, "name": "Clutch 2 upper adaptation point"}
   ]},
@@ -2387,7 +2387,7 @@
   "signals": [
     {"id": "A5_MQB_DL382_CLUTCH_T_CALCULATED", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Clutch temperature calculated"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2002"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2002"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ENG_TQ_7E1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
@@ -2403,15 +2403,15 @@
   "signals": [
     {"id": "A5_ATF_T", "path": "Fluids", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2105"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2105"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_TQ_TRANSMITTING_FUNCTION", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "scalar" }, "name": "Torque transmitting function, ratio"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2106"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2106"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_VSS_HR", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed, HR", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2108"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2108"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_DRIVING_RES_INDEX", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "add": -128, "unit": "scalar" }, "name": "Driving resistance index"}
   ]},
@@ -2419,7 +2419,7 @@
   "signals": [
     {"id": "A5_DRIVING_MODE_SENS", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "scalar" }, "name": "Driving mode sensor, hall sensor a"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "210E"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "210E"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_DRIVING_POS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Driving position"}
   ]},
@@ -2478,11 +2478,11 @@
   "signals": [
     {"id": "A5_TORQUE_CONVERTER_SLIP_TCM", "path": "ECU", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "rpm" }, "name": "Torque converter slip"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "2142"}, "freq": 0.25, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "2142"}, "freq": 0.25, "dbgfilter": { "to": 2018, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_SPEC_TQ_CLU_1_DATA", "path": "Transmission", "fmt": { "len": 16, "max": 1638, "min": -1638, "div": 20, "sign": true, "unit": "newtonMeters" }, "name": "Specified torque clutch 1 - data"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "2143"}, "freq": 0.25, "dbgfilter": { "to": 2018, "years": [2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "2143"}, "freq": 0.25, "dbgfilter": { "to": 2018, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "A5_SPEC_TQ_CLU_2_DATA", "path": "Transmission", "fmt": { "len": 16, "max": 1638, "min": -1638, "div": 20, "sign": true, "unit": "newtonMeters" }, "name": "Specified torque clutch 2 - data"}
   ]},
@@ -2494,7 +2494,7 @@
   "signals": [
     {"id": "A5_MQB_DL382_CLUTCH_2_P", "path": "Transmission", "fmt": { "len": 8, "max": 24.5, "min": -1, "div": 10, "add": -1, "unit": "bars" }, "name": "Clutch 2 pressure"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "282C"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018], "from": 2020 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "282C"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018], "from": 2021 },
   "signals": [
     {"id": "A5_ROUTE_DATA_ACTIVE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Route data, active"}
   ]},
@@ -2623,15 +2623,15 @@
     {"id": "A5_SHIFT_PROCCESS_TGT", "path": "Transmission", "fmt": {          "len": 8, "max": 255, "unit": "scalar" }, "name": "Shift process, target gear"},
     {"id": "A5_SHIFT_PROCCESS",     "path": "Transmission", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "scalar" }, "name": "Shift process, selected gear"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "70D6"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "70D6"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_AUX_HYDRAULIC_PMP", "path": "Movement", "fmt": { "len": 8, "max": 8160, "mul": 32, "unit": "rpm" }, "name": "Aux. hydraulic pump RPM"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F40D"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F40D"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_VSS_7E1", "path": "Movement", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F449"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2020, 2021], "from": 2024 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F449"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2024 },
   "signals": [
     {"id": "A5_ACCEL_PEDAL_POS_7E1", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]}

@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221AC3|f=2016-
+test_cases:
+- expected_values:
+    A5_MQB_DPF_TIME_SINCE_LAST_REGEN: 8.23828
+  response: 7E805621AC3107A
+- expected_values:
+    A5_MQB_DPF_TIME_SINCE_LAST_REGEN: 8.25195
+  response: 7E805621AC31081
+- expected_values:
+    A5_MQB_DPF_TIME_SINCE_LAST_REGEN: 8.25976
+  response: 7E805621AC31085
+- expected_values:
+    A5_MQB_DPF_TIME_SINCE_LAST_REGEN: 8.26758
+  response: 7E805621AC31089
+- expected_values:
+    A5_MQB_DPF_TIME_SINCE_LAST_REGEN: 8.27539
+  response: 7E805621AC3108D
+- expected_values:
+    A5_MQB_DPF_TIME_SINCE_LAST_REGEN: 8.2832
+  response: 7E805621AC31091
+- expected_values:
+    A5_MQB_DPF_TIME_SINCE_LAST_REGEN: 8.29101
+  response: 7E805621AC31095

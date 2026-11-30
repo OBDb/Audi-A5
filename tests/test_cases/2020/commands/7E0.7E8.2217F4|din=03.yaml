@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2217F4|din=03
+test_cases:
+- expected_values:
+    A5_LOW_P_EGR_CLOSING: 81.06689
+  response: 7E8056217F4060F
+- expected_values:
+    A5_LOW_P_EGR_CLOSING: 75.03662
+  response: 7E8056217F407FD
+- expected_values:
+    A5_LOW_P_EGR_CLOSING: 74.89014
+  response: 7E8056217F40809

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210F1
+test_cases:
+- expected_values:
+    A5_PQ35_DPF_DIFF_P_OFFSET: -5
+  response: 7E8056210F1FFFB

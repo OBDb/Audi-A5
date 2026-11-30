@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221ABD|f=2016-
+test_cases:
+- expected_values:
+    A5_MQB_DPF_OIL_ASH_MASS: 34.00971
+  response: 7E807621ABD110137A7
+- expected_values:
+    A5_MQB_DPF_OIL_ASH_MASS: 34.00975
+  response: 7E807621ABD110138C7
+- expected_values:
+    A5_MQB_DPF_OIL_ASH_MASS: 34.00977
+  response: 7E807621ABD1101397B
+- expected_values:
+    A5_MQB_DPF_OIL_ASH_MASS: 34.0098
+  response: 7E807621ABD11013A53
+- expected_values:
+    A5_MQB_DPF_OIL_ASH_MASS: 34.00981
+  response: 7E807621ABD11013ACB
+- expected_values:
+    A5_MQB_DPF_OIL_ASH_MASS: 34.00983
+  response: 7E807621ABD11013B8B
+- expected_values:
+    A5_MQB_DPF_OIL_ASH_MASS: 34.00985
+  response: 7E807621ABD11013C1B

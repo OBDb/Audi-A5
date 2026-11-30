@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2210C2
+test_cases:
+- expected_values:
+    A5_PQ35_EGR_DUTY: 18.15
+  response: 7E8056210C20717
+- expected_values:
+    A5_PQ35_EGR_DUTY: 22.94
+  response: 7E8056210C208F6
+- expected_values:
+    A5_PQ35_EGR_DUTY: 23.14
+  response: 7E8056210C2090A
+- expected_values:
+    A5_PQ35_EGR_DUTY: 23.2
+  response: 7E8056210C20910
+- expected_values:
+    A5_PQ35_EGR_DUTY: 23.23
+  response: 7E8056210C20913
+- expected_values:
+    A5_PQ35_EGR_DUTY: 23.3
+  response: 7E8056210C2091A

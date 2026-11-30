@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221181|din=03
+test_cases:
+- expected_values:
+    A5_CHG_ADJUSTER_OUTPUT: 88.57
+  response: '7E8056211812299'
+- expected_values:
+    A5_CHG_ADJUSTER_OUTPUT: 88.62
+  response: 7E805621181229E
+- expected_values:
+    A5_CHG_ADJUSTER_OUTPUT: 88.64
+  response: 7E80562118122A0
