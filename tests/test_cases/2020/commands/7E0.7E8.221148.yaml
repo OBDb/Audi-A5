@@ -4,17 +4,11 @@ test_cases:
     A5_PQ35_FUEL_METER: 28.02
   response: 7E8056211480AF2
 - expected_values:
-    A5_PQ35_FUEL_METER: 28.09
-  response: 7E8056211480AF9
-- expected_values:
-    A5_PQ35_FUEL_METER: 28.1
-  response: 7E8056211480AFA
-- expected_values:
-    A5_PQ35_FUEL_METER: 28.11
-  response: 7E8056211480AFB
-- expected_values:
-    A5_PQ35_FUEL_METER: 28.12
-  response: 7E8056211480AFC
-- expected_values:
     A5_PQ35_FUEL_METER: 28.15
   response: 7E8056211480AFF
+- expected_values:
+    A5_PQ35_FUEL_METER: 35.88
+  response: 7E8056211480E04
+- expected_values:
+    A5_PQ35_FUEL_METER: 47
+  response: 7E805621148125C

@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22133B
 test_cases:
 - expected_values:
+    A5_PQ35_CAMS_SPD: 496.5
+  response: 7E80562133B0677
+- expected_values:
+    A5_PQ35_CAMS_SPD: 515.7
+  response: 7E80562133B06B7
+- expected_values:
     A5_PQ35_CAMS_SPD: 516
   response: 7E80562133B06B8
 - expected_values:
@@ -12,3 +18,15 @@ test_cases:
 - expected_values:
     A5_PQ35_CAMS_SPD: 516.9
   response: 7E80562133B06BB
+- expected_values:
+    A5_PQ35_CAMS_SPD: 522.3
+  response: 7E80562133B06CD
+- expected_values:
+    A5_PQ35_CAMS_SPD: 796.5
+  response: 7E80562133B0A5F
+- expected_values:
+    A5_PQ35_CAMS_SPD: 894
+  response: 7E80562133B0BA4
+- expected_values:
+    A5_PQ35_CAMS_SPD: 951.9
+  response: 7E80562133B0C65

@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A5_PQ35_LIM_ACCEL_PED: 0
   response: 7E8056211A60000
+- expected_values:
+    A5_PQ35_LIM_ACCEL_PED: 17.3
+  response: 7E8056211A600AD
+- expected_values:
+    A5_PQ35_LIM_ACCEL_PED: 22.8
+  response: 7E8056211A600E4
+- expected_values:
+    A5_PQ35_LIM_ACCEL_PED: 28.3
+  response: 7E8056211A6011B
+- expected_values:
+    A5_PQ35_LIM_ACCEL_PED: 166
+  response: 7E8056211A6067C

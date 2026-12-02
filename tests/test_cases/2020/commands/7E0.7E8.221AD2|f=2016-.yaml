@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_MQB_DPF_REGEN_RELEASE_REQUIREMENT: 0
   response: 7E804621AD200
+- expected_values:
+    A5_MQB_DPF_REGEN_RELEASE_REQUIREMENT: 4
+  response: 7E804621AD204

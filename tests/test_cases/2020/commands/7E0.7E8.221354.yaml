@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     A5_PQ35_SOOT_IDX: 1
   response: '7E8056213540001'
+- expected_values:
+    A5_PQ35_SOOT_IDX: 2
+  response: '7E8056213540002'
+- expected_values:
+    A5_PQ35_SOOT_IDX: 4
+  response: '7E8056213540004'

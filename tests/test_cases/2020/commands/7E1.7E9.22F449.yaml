@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_ACCEL_PEDAL_POS_7E1: 14.90196
   response: 7E90462F44926
+- expected_values:
+    A5_ACCEL_PEDAL_POS_7E1: 21.96078
+  response: 7E90462F44938
+- expected_values:
+    A5_ACCEL_PEDAL_POS_7E1: 29.01961
+  response: 7E90462F4494A

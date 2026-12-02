@@ -4,11 +4,5 @@ test_cases:
     A5_TCO_1_ST: -25
   response: 7E8056211D00F5F
 - expected_values:
-    A5_TCO_1_ST: -25
-  response: 7E8056211D00F65
-- expected_values:
-    A5_TCO_1_ST: -25
-  response: 7E8056211D00F70
-- expected_values:
-    A5_TCO_1_ST: -25
-  response: 7E8056211D00F76
+    A5_TCO_1_ST: -15
+  response: 7E8056211D019EA

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_PQ35_POST_INJ_1_START: 0
   response: 7E8056211F40000
+- expected_values:
+    A5_PQ35_POST_INJ_1_START: -11.88
+  response: 7E8056211F4FDAE

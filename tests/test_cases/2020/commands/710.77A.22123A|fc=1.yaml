@@ -18,3 +18,21 @@ test_cases:
   response: |-
     77A100B62123A0001AA
     77A21A70001A97CAAAA
+- expected_values:
+    A5_BZE_Q_ELAD: 10892.4
+    A5_BZE_Q_LAD: 10922.4
+  response: |-
+    77A100B62123A0001AA
+    77A21A80001A97CAAAA
+- expected_values:
+    A5_BZE_Q_ELAD: 10892.4
+    A5_BZE_Q_LAD: 10922.5
+  response: |-
+    77A100B62123A0001AA
+    77A21A90001A97CAAAA
+- expected_values:
+    A5_BZE_Q_ELAD: 10892.4
+    A5_BZE_Q_LAD: 10922.7
+  response: |-
+    77A100B62123A0001AA
+    77A21AB0001A97CAAAA

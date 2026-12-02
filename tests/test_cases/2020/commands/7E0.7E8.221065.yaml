@@ -2,22 +2,13 @@ command_id: 7E0.7E8.221065
 test_cases:
 - expected_values:
     A5_CYL_HEAD_T: null
+  response: 7E80562106517BF
+- expected_values:
+    A5_CYL_HEAD_T: null
+  response: 7E805621065185E
+- expected_values:
+    A5_CYL_HEAD_T: null
   response: 7E805621065195F
 - expected_values:
     A5_CYL_HEAD_T: null
-  response: 7E805621065198A
-- expected_values:
-    A5_CYL_HEAD_T: null
-  response: 7E805621065199C
-- expected_values:
-    A5_CYL_HEAD_T: null
-  response: 7E80562106519A2
-- expected_values:
-    A5_CYL_HEAD_T: null
-  response: 7E80562106519B5
-- expected_values:
-    A5_CYL_HEAD_T: null
-  response: 7E80562106519C1
-- expected_values:
-    A5_CYL_HEAD_T: null
-  response: 7E80562106519D3
+  response: 7E80562106519E5

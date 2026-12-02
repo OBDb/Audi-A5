@@ -1,23 +1,11 @@
 command_id: 7E0.7E8.2214C7
 test_cases:
 - expected_values:
-    A5_PQ35_PRE_INJ_1_START: 2.02
-  response: 7E8056214C70065
+    A5_PQ35_PRE_INJ_1_START: 1.96
+  response: 7E8056214C70062
 - expected_values:
-    A5_PQ35_PRE_INJ_1_START: 2.04
-  response: 7E8056214C70066
+    A5_PQ35_PRE_INJ_1_START: 3.22
+  response: 7E8056214C700A1
 - expected_values:
-    A5_PQ35_PRE_INJ_1_START: 2.06
-  response: 7E8056214C70067
-- expected_values:
-    A5_PQ35_PRE_INJ_1_START: 2.12
-  response: 7E8056214C7006A
-- expected_values:
-    A5_PQ35_PRE_INJ_1_START: 2.14
-  response: 7E8056214C7006B
-- expected_values:
-    A5_PQ35_PRE_INJ_1_START: 2.22
-  response: 7E8056214C7006F
-- expected_values:
-    A5_PQ35_PRE_INJ_1_START: 2.32
-  response: 7E8056214C70074
+    A5_PQ35_PRE_INJ_1_START: 11.6
+  response: 7E8056214C70244

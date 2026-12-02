@@ -4,20 +4,5 @@ test_cases:
     A5_PQ35_FUEL_T: 22.2
   response: 7E80562162D0B89
 - expected_values:
-    A5_PQ35_FUEL_T: 22.3
-  response: 7E80562162D0B8A
-- expected_values:
-    A5_PQ35_FUEL_T: 22.6
-  response: 7E80562162D0B8D
-- expected_values:
-    A5_PQ35_FUEL_T: 22.9
-  response: 7E80562162D0B90
-- expected_values:
-    A5_PQ35_FUEL_T: 23.1
-  response: 7E80562162D0B92
-- expected_values:
-    A5_PQ35_FUEL_T: 23.3
-  response: 7E80562162D0B94
-- expected_values:
-    A5_PQ35_FUEL_T: 23.6
-  response: 7E80562162D0B97
+    A5_PQ35_FUEL_T: 25.4
+  response: 7E80562162D0BA9

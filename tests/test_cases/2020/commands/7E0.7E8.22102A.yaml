@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     A5_ACCEL_PEDAL_SENS_1_V: 0
   response: 7E80562102A0000
+- expected_values:
+    A5_ACCEL_PEDAL_SENS_1_V: 82.4
+  response: 7E80562102A019C
+- expected_values:
+    A5_ACCEL_PEDAL_SENS_1_V: 149.8
+  response: 7E80562102A02ED
+- expected_values:
+    A5_ACCEL_PEDAL_SENS_1_V: 403.6
+  response: 7E80562102A07E2

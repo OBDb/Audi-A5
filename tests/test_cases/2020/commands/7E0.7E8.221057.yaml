@@ -1,23 +1,14 @@
 command_id: 7E0.7E8.221057
 test_cases:
 - expected_values:
-    A5_PQ35_CHG_P: 4.49
-  response: 7E805621057118A
+    A5_PQ35_CHG_P: 4.136
+  response: '7E8056210571028'
 - expected_values:
-    A5_PQ35_CHG_P: 5.04
-  response: 7E80562105713B0
+    A5_PQ35_CHG_P: 5.108
+  response: 7E80562105713F4
 - expected_values:
-    A5_PQ35_CHG_P: 5.077
-  response: 7E80562105713D5
+    A5_PQ35_CHG_P: 5.134
+  response: 7E805621057140E
 - expected_values:
-    A5_PQ35_CHG_P: 5.086
-  response: 7E80562105713DE
-- expected_values:
-    A5_PQ35_CHG_P: 5.088
-  response: 7E80562105713E0
-- expected_values:
-    A5_PQ35_CHG_P: 5.092
-  response: 7E80562105713E4
-- expected_values:
-    A5_PQ35_CHG_P: 5.102
-  response: 7E80562105713EE
+    A5_PQ35_CHG_P: 8.8
+  response: '7E8056210572260'

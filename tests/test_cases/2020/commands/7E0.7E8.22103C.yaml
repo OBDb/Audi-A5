@@ -1,20 +1,14 @@
 command_id: 7E0.7E8.22103C
 test_cases:
 - expected_values:
-    A5_MQB_INT_MAN_P: 889
-  response: 7E80562103C0379
+    A5_MQB_INT_MAN_P: 852
+  response: 7E80562103C0354
 - expected_values:
-    A5_MQB_INT_MAN_P: 997
-  response: 7E80562103C03E5
+    A5_MQB_INT_MAN_P: 1021
+  response: 7E80562103C03FD
 - expected_values:
-    A5_MQB_INT_MAN_P: 1010
-  response: 7E80562103C03F2
+    A5_MQB_INT_MAN_P: 1031
+  response: 7E80562103C0407
 - expected_values:
-    A5_MQB_INT_MAN_P: 1016
-  response: 7E80562103C03F8
-- expected_values:
-    A5_MQB_INT_MAN_P: 1017
-  response: 7E80562103C03F9
-- expected_values:
-    A5_MQB_INT_MAN_P: 1019
-  response: 7E80562103C03FB
+    A5_MQB_INT_MAN_P: 1526
+  response: 7E80562103C05F6

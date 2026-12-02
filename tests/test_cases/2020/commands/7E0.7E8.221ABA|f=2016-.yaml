@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     A5_MQB_DPF_DISTANCE_SINCE_LAST_REGEN: 199.8
   response: 7E805621ABA07CE
+- expected_values:
+    A5_MQB_DPF_DISTANCE_SINCE_LAST_REGEN: 200.1
+  response: 7E805621ABA07D1
+- expected_values:
+    A5_MQB_DPF_DISTANCE_SINCE_LAST_REGEN: 200.2
+  response: 7E805621ABA07D2
+- expected_values:
+    A5_MQB_DPF_DISTANCE_SINCE_LAST_REGEN: 200.3
+  response: 7E805621ABA07D3

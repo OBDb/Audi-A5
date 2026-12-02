@@ -1,15 +1,30 @@
 command_id: 7E0.7E8.22F469|f=2016-,din=03
 test_cases:
 - expected_values:
+    A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 47
+  response: |-
+    7E8100A62F4693F2F2C
+    7E8217896937E000000
+- expected_values:
     A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 56
   response: |-
     7E8100A62F4693F3839
     7E821822F3082000000
 - expected_values:
+    A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 68
+  response: |-
+    7E8100A62F4693F4443
+    7E8217F404080000000
+- expected_values:
     A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 72
   response: |-
     7E8100A62F4693F4847
     7E8217F3E3F82000000
+- expected_values:
+    A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 72
+  response: |-
+    7E8100A62F4693F4847
+    7E8217F3F3F80000000
 - expected_values:
     A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 72
   response: |-

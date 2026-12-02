@@ -1,6 +1,12 @@
 command_id: 713.77D.222005|fc=1
 test_cases:
 - expected_values:
+    A5_P_BRAKE_SERVO_UNIT: -964.6875
+  response: 77D05622005C3B5
+- expected_values:
+    A5_P_BRAKE_SERVO_UNIT: -955.6875
+  response: 77D05622005C445
+- expected_values:
     A5_P_BRAKE_SERVO_UNIT: -955.375
   response: 77D05622005C44A
 - expected_values:
@@ -9,3 +15,6 @@ test_cases:
 - expected_values:
     A5_P_BRAKE_SERVO_UNIT: -953.6875
   response: 77D05622005C465
+- expected_values:
+    A5_P_BRAKE_SERVO_UNIT: -872.4375
+  response: 77D05622005C979
