@@ -1,23 +1,11 @@
 command_id: 7E0.7E8.221301
 test_cases:
 - expected_values:
+    A5_PQ35_LIM_SMOKE: 97.9
+  response: 7E80562130103D3
+- expected_values:
     A5_PQ35_LIM_SMOKE: 128
   response: '7E8056213010500'
 - expected_values:
-    A5_PQ35_LIM_SMOKE: 130.5
-  response: '7E8056213010519'
-- expected_values:
-    A5_PQ35_LIM_SMOKE: 132.1
-  response: '7E8056213010529'
-- expected_values:
-    A5_PQ35_LIM_SMOKE: 132.9
-  response: '7E8056213010531'
-- expected_values:
-    A5_PQ35_LIM_SMOKE: 133
-  response: '7E8056213010532'
-- expected_values:
-    A5_PQ35_LIM_SMOKE: 133.3
-  response: '7E8056213010535'
-- expected_values:
-    A5_PQ35_LIM_SMOKE: 133.8
-  response: 7E805621301053A
+    A5_PQ35_LIM_SMOKE: 179.1
+  response: 7E80562130106FF

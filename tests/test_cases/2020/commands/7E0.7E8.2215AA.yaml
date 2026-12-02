@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_PQ35_SELECTED_GEAR: 0
   response: 7E8056215AA0008
+- expected_values:
+    A5_PQ35_SELECTED_GEAR: 0
+  response: 7E8056215AA000C
+- expected_values:
+    A5_PQ35_SELECTED_GEAR: 32
+  response: 7E8056215AA2008

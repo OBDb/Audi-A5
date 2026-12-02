@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.222142|fc=1
 test_cases:
 - expected_values:
+    A5_SPEC_TQ_CLU_1_DATA: 8
+  response: 7E90562214200A0
+- expected_values:
+    A5_SPEC_TQ_CLU_1_DATA: 33.5
+  response: 7E905622142029E
+- expected_values:
+    A5_SPEC_TQ_CLU_1_DATA: 38.45
+  response: '7E9056221420301'
+- expected_values:
     A5_SPEC_TQ_CLU_1_DATA: -500
   response: 7E905622142D8F0

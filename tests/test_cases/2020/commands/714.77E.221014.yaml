@@ -1,8 +1,8 @@
 command_id: 714.77E.221014
 test_cases:
 - expected_values:
-    A5_AAT: 5
-  response: 77E046210146E
+    A5_AAT: 0
+  response: '77E0462101464'
 - expected_values:
     A5_AAT: 35
   response: 77E04621014AA

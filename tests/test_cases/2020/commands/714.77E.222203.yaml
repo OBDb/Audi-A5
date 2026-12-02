@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_ODO_DASH: 117645
   response: 77E0662220301CB8D
+- expected_values:
+    A5_ODO_DASH: 117646
+  response: 77E0662220301CB8E

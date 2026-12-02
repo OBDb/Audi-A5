@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_VSS_HR: 0
   response: '7E9056221060000'
+- expected_values:
+    A5_VSS_HR: 11.2
+  response: '7E9056221060460'
+- expected_values:
+    A5_VSS_HR: 16.9
+  response: 7E905622106069A

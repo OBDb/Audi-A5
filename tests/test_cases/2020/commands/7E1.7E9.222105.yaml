@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_TQ_TRANSMITTING_FUNCTION: 0
   response: '7E9056221050000'
+- expected_values:
+    A5_TQ_TRANSMITTING_FUNCTION: 8.9
+  response: '7E9056221050059'
+- expected_values:
+    A5_TQ_TRANSMITTING_FUNCTION: 12.9
+  response: '7E9056221050081'

@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.221169
 test_cases:
 - expected_values:
+    A5_PQ35_FUEL_P_HIGH: 297400
+  response: 7E8056211690B9E
+- expected_values:
     A5_PQ35_FUEL_P_HIGH: 300100
   response: 7E8056211690BB9
+- expected_values:
+    A5_PQ35_FUEL_P_HIGH: 399600
+  response: 7E8056211690F9C
+- expected_values:
+    A5_PQ35_FUEL_P_HIGH: 679200
+  response: 7E8056211691A88
+- expected_values:
+    A5_PQ35_FUEL_P_HIGH: 805500
+  response: 7E8056211691F77

@@ -15,3 +15,23 @@ test_cases:
   response: |-
     778100C625036006300
     7782159017901EC00AA
+- expected_values:
+    A5_HUMIDITY_SENS_REL: 44.055
+  response: |-
+    778100C625036006300
+    7782159017901EE00AA
+- expected_values:
+    A5_HUMIDITY_SENS_REL: 42.075
+  response: |-
+    778100C625036006400
+    7782155017801F200AA
+- expected_values:
+    A5_HUMIDITY_SENS_REL: 43.56
+  response: |-
+    778100C625036006400
+    7782158017A01F000AA
+- expected_values:
+    A5_HUMIDITY_SENS_REL: 44.055
+  response: |-
+    778100C625036006400
+    7782159017C01F100AA

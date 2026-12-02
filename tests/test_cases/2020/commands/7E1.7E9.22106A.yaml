@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_RESERVE_TQ: 0
   response: 7E90562106A0000
+- expected_values:
+    A5_RESERVE_TQ: 631
+  response: 7E90562106A0277
+- expected_values:
+    A5_RESERVE_TQ: 1276
+  response: 7E90562106A04FC

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     A5_PQ35_DIFF_P: 8
   response: 7E8056214F50008
+- expected_values:
+    A5_PQ35_DIFF_P: 10
+  response: 7E8056214F5000A

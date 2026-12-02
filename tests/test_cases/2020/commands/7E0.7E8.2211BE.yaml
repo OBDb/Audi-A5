@@ -15,3 +15,15 @@ test_cases:
 - expected_values:
     A5_EOT_V2: 76.1
   response: 7E8056211BE0DA4
+- expected_values:
+    A5_EOT_V2: 76.3
+  response: 7E8056211BE0DA6
+- expected_values:
+    A5_EOT_V2: 76.9
+  response: 7E8056211BE0DAC
+- expected_values:
+    A5_EOT_V2: 77.5
+  response: 7E8056211BE0DB2
+- expected_values:
+    A5_EOT_V2: 77.9
+  response: 7E8056211BE0DB6

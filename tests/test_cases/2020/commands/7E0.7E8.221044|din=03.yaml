@@ -6,5 +6,11 @@ test_cases:
     221044
     7E8056210447FFF
 - expected_values:
+    A5_DPF_SFC_T: 144.2
+  response: 7E805621044104D
+- expected_values:
+    A5_DPF_SFC_T: 151
+  response: '7E8056210441091'
+- expected_values:
     A5_DPF_SFC_T: 168.8
   response: '7E8056210441143'

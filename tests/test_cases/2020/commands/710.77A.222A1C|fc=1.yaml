@@ -1,6 +1,9 @@
 command_id: 710.77A.222A1C|fc=1
 test_cases:
 - expected_values:
+    A5_GEN_CURRENT: 40.7
+  response: 77A05622A1C013D
+- expected_values:
     A5_GEN_CURRENT: 40.8
   response: 77A05622A1C013E
 - expected_values:
@@ -9,3 +12,9 @@ test_cases:
 - expected_values:
     A5_GEN_CURRENT: 43.6
   response: 77A05622A1C015A
+- expected_values:
+    A5_GEN_CURRENT: 45.9
+  response: 77A05622A1C0171
+- expected_values:
+    A5_GEN_CURRENT: 49.4
+  response: 77A05622A1C0194
