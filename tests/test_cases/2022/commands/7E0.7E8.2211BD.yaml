@@ -1,32 +1,32 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.1556
+    A5_EOT_ECM: 15.8
   response: 7E8056211BD0B49
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.1672
+    A5_EOT_ECM: 18.7
   response: 7E8056211BD0B66
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.1748
+    A5_EOT_ECM: 20.6
   response: 7E8056211BD0B79
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.1828
+    A5_EOT_ECM: 22.6
   response: 7E8056211BD0B8D
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.184
+    A5_EOT_ECM: 22.9
   response: 7E8056211BD0B90
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.1968
+    A5_EOT_ECM: 26.1
   response: 7E8056211BD0BB0
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.1972
+    A5_EOT_ECM: 26.2
   response: 7E8056211BD0BB1
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.2036
+    A5_EOT_ECM: 27.8
   response: 7E8056211BD0BC1
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.3764
+    A5_EOT_ECM: 71
   response: 7E8056211BD0D71
 - expected_values:
-    A5_OIL_LEVEL_WARN: 1.4396
+    A5_EOT_ECM: 86.8
   response: 7E8056211BD0E0F
