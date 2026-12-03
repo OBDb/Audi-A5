@@ -13,5 +13,5 @@ test_cases:
     A5_CABIN_T: null
   response: 7B0056226137D02
 - expected_values:
-    A5_CABIN_T: -1.1
-  response: 7B005622613FFF5
+    A5_CABIN_T: -3.1
+  response: 7B005622613FFE1
