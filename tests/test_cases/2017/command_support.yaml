@@ -542,6 +542,9 @@ supported_commands_by_ecu:
   - 0142:VPWR
   - 0146:AAT
   - 0149:APP_D
+  - 7E4.7EC.0104
+  - 7E4.7EC.0105
+  - 7E4.7EC.010C
 unsupported_commands_by_ecu:
   "70B":
   - 70B.2218A0
@@ -1540,10 +1543,6 @@ unsupported_commands_by_ecu:
   - 7E1.7E9.227064
   - 7E1.7E9.2270E0
   - 7E1.7E9.2270E1
-  "7E4":
-  - 7E4.7EC.0104
-  - 7E4.7EC.0105
-  - 7E4.7EC.010C
   "7E5":
   - 7E5.221E17
   - 7E5.221E18
