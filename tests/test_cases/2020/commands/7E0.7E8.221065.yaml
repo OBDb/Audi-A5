@@ -5,10 +5,10 @@ test_cases:
   response: 7E80562106517BF
 - expected_values:
     A5_CYL_HEAD_T: null
-  response: 7E805621065185E
-- expected_values:
-    A5_CYL_HEAD_T: null
-  response: 7E805621065195F
-- expected_values:
-    A5_CYL_HEAD_T: null
   response: 7E80562106519E5
+- expected_values:
+    A5_CYL_HEAD_T: null
+  response: 7E8056210651E0B
+- expected_values:
+    A5_CYL_HEAD_T: null
+  response: 7E805621065207A
