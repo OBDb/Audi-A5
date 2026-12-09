@@ -4,11 +4,17 @@ test_cases:
     A5_CLU_1_T_TIME_RANGE_0: 46.18
   response: '7E9056210650509'
 - expected_values:
+    A5_CLU_1_T_TIME_RANGE_0: 1044.58
+  response: 7E90562106505CC
+- expected_values:
     A5_CLU_1_T_TIME_RANGE_0: 1244.26
   response: 7E90562106505F3
 - expected_values:
     A5_CLU_1_T_TIME_RANGE_0: 1290.34
   response: 7E90562106505FC
+- expected_values:
+    A5_CLU_1_T_TIME_RANGE_0: 757.88
+  response: '7E9056210650694'
 - expected_values:
     A5_CLU_1_T_TIME_RANGE_0: 1029.26
   response: 7E90562106507C9

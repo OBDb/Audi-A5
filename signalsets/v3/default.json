@@ -472,7 +472,7 @@
   "signals": [
     {"id": "A5_PQ35_BAT_V_2", "path": "Battery", "fmt": { "len": 16, "max": 20, "div": 50, "nullmin": 0, "nullmax": 20, "unit": "volts" }, "name": "Battery voltage variant"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1065"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1065"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 16, "max": 600, "min": -460, "mul": 9, "div": 50, "add": -460, "nullmax": 600, "unit": "fahrenheit" }, "name": "Cylinder head temperature"}
   ]},
