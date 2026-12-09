@@ -25,3 +25,8 @@ test_cases:
   response: |-
     77A100A622AB6011D01
     77A211D07FD01AAAAAA
+- expected_values:
+    A5_RANGE_V2: 480
+  response: |-
+    77A100A622AB601E001
+    77A21E007FD00AAAAAA

@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     A5_ANALYSIS_CLU_1_T_2: 92.2
   response: '7E9056210670212'
+- expected_values:
+    A5_ANALYSIS_CLU_1_T_2: 1198.14
+  response: 7E90562106703EA
+- expected_values:
+    A5_ANALYSIS_CLU_1_T_2: 82
+  response: '7E9056210670410'
