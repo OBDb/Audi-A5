@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.22111C|din=03
 test_cases:
 - expected_values:
-    A5_FUEL_T_7E0_2: 7.3
-  response: 7E80562111C0AF4
+    A5_FUEL_T_7E0_2: 7.1
+  response: 7E80562111C0AF2
 - expected_values:
-    A5_FUEL_T_7E0_2: 33.8
-  response: 7E80562111C0BFD
+    A5_FUEL_T_7E0_2: 8.2
+  response: 7E80562111C0AFD
+- expected_values:
+    A5_FUEL_T_7E0_2: 8.8
+  response: 7E80562111C0B03
 - expected_values:
     A5_FUEL_T_7E0_2: 34.6
   response: 7E80562111C0C05
