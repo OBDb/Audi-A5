@@ -4,5 +4,11 @@ test_cases:
     A5_ANALYSIS_CLU_1_T_1: 0
   response: '7E9056210660000'
 - expected_values:
+    A5_ANALYSIS_CLU_1_T_1: 1198.12
+  response: 7E90562106602EA
+- expected_values:
     A5_ANALYSIS_CLU_1_T_1: 363.58
   response: '7E9056210660347'
+- expected_values:
+    A5_ANALYSIS_CLU_1_T_1: 128.08
+  response: '7E9056210660419'
