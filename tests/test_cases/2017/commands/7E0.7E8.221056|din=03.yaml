@@ -10,5 +10,5 @@ test_cases:
     A5_CHG_AIR_P_ACT: 1024
   response: '7E8056210560400'
 - expected_values:
-    A5_CHG_AIR_P_ACT: 2932
-  response: 7E8056210560B74
+    A5_CHG_AIR_P_ACT: 3092
+  response: 7E8056210560C14
