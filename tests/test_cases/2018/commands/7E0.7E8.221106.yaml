@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221106
+test_cases:
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_2: 0
+  response: '7E8056211060000'
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_2: 0.14
+  response: 7E805621106000E
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_2: 0.22
+  response: '7E8056211060016'
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_2: 0.3
+  response: 7E805621106001E
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_2: -0.23
+  response: 7E805621106FFE9
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_2: -0.14
+  response: 7E805621106FFF2

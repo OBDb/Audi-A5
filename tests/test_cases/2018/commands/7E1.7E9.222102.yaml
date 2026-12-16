@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222102
+test_cases:
+- expected_values:
+    A5_MQB_TCM_TRANSMISSION_INPUT_SPD: 633
+  response: 7E90562210209E4

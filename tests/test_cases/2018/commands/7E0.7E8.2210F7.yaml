@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2210F7
+test_cases:
+- expected_values:
+    A5_MIS_1: 4682
+  response: 7E8056210F7124A
+- expected_values:
+    A5_MIS_1: 4693
+  response: 7E8056210F71255
+- expected_values:
+    A5_MIS_1: 4717
+  response: 7E8056210F7126D
+- expected_values:
+    A5_MIS_1: 4736
+  response: 7E8056210F71280
+- expected_values:
+    A5_MIS_1: 4755
+  response: 7E8056210F71293
+- expected_values:
+    A5_MIS_1: 4793
+  response: 7E8056210F712B9

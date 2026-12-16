@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221526
+test_cases:
+- expected_values:
+    A5_MQB_NOX_CONC_BEHIND_TURBO: 56
+  response: '7E8056215260038'
+- expected_values:
+    A5_MQB_NOX_CONC_BEHIND_TURBO: 91
+  response: 7E805621526005B
+- expected_values:
+    A5_MQB_NOX_CONC_BEHIND_TURBO: 92
+  response: 7E805621526005C
+- expected_values:
+    A5_MQB_NOX_CONC_BEHIND_TURBO: 93
+  response: 7E805621526005D
+- expected_values:
+    A5_MQB_NOX_CONC_BEHIND_TURBO: 98
+  response: '7E8056215260062'
+- expected_values:
+    A5_MQB_NOX_CONC_BEHIND_TURBO: 107
+  response: 7E805621526006B

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221107
+test_cases:
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_5: 0.02
+  response: '7E8056211070002'
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_5: 0.06
+  response: '7E8056211070006'
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_5: 0.17
+  response: '7E8056211070011'
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_5: 0.22
+  response: '7E8056211070016'
+- expected_values:
+    A5_INJ_AMOUNT_DEV_CYL_5: 0.27
+  response: 7E805621107001B

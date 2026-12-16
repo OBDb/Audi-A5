@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211BF
+test_cases:
+- expected_values:
+    A5_PQ35_FUEL_P_REG: 15.88
+  response: 7E8056211BF0634
+- expected_values:
+    A5_PQ35_FUEL_P_REG: 15.89
+  response: 7E8056211BF0635
+- expected_values:
+    A5_PQ35_FUEL_P_REG: 16.52
+  response: 7E8056211BF0674
+- expected_values:
+    A5_PQ35_FUEL_P_REG: 16.59
+  response: 7E8056211BF067B
+- expected_values:
+    A5_PQ35_FUEL_P_REG: 16.63
+  response: 7E8056211BF067F
+- expected_values:
+    A5_PQ35_FUEL_P_REG: 16.65
+  response: 7E8056211BF0681

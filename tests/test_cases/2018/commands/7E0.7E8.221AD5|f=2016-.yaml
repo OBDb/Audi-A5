@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221AD5|f=2016-
+test_cases:
+- expected_values:
+    A5_MQB_DPF_INLET_LAMBDA_VALUE: 3.164
+  response: 7E805621AD50C5C
+- expected_values:
+    A5_MQB_DPF_INLET_LAMBDA_VALUE: 4.448
+  response: 7E805621AD51160
+- expected_values:
+    A5_MQB_DPF_INLET_LAMBDA_VALUE: 4.622
+  response: 7E805621AD5120E
+- expected_values:
+    A5_MQB_DPF_INLET_LAMBDA_VALUE: 4.681
+  response: 7E805621AD51249
+- expected_values:
+    A5_MQB_DPF_INLET_LAMBDA_VALUE: 8.09
+  response: 7E805621AD51F9A
+- expected_values:
+    A5_MQB_DPF_INLET_LAMBDA_VALUE: 9.406
+  response: 7E805621AD524BE

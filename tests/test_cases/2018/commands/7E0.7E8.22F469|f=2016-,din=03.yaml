@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.22F469|f=2016-,din=03
+test_cases:
+- expected_values:
+    A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 51
+  response: |-
+    7E8100A62F469073332
+    7E8217E000000000000

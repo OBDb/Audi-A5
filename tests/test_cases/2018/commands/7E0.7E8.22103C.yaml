@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22103C
+test_cases:
+- expected_values:
+    A5_MQB_INT_MAN_P: 768
+  response: 7E80562103C0300
+- expected_values:
+    A5_MQB_INT_MAN_P: 806
+  response: 7E80562103C0326
+- expected_values:
+    A5_MQB_INT_MAN_P: 839
+  response: 7E80562103C0347
+- expected_values:
+    A5_MQB_INT_MAN_P: 889
+  response: 7E80562103C0379
+- expected_values:
+    A5_MQB_INT_MAN_P: 890
+  response: 7E80562103C037A
+- expected_values:
+    A5_MQB_INT_MAN_P: 891
+  response: 7E80562103C037B

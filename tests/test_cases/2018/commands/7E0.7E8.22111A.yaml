@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22111A
+test_cases:
+- expected_values:
+    A5_PQ35_FUEL_FLOW: 0
+  response: 7E80562111A0000
+- expected_values:
+    A5_PQ35_FUEL_FLOW: 0.61
+  response: 7E80562111A003D
+- expected_values:
+    A5_PQ35_FUEL_FLOW: 1.76
+  response: 7E80562111A00B0
+- expected_values:
+    A5_PQ35_FUEL_FLOW: 2.35
+  response: 7E80562111A00EB

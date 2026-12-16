@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2214D1
+test_cases:
+- expected_values:
+    A5_PQ35_PRE_INJ_2_DURATION: 0
+  response: 7E8056214D10000
+- expected_values:
+    A5_PQ35_PRE_INJ_2_DURATION: 0.2632
+  response: 7E8056214D10292
+- expected_values:
+    A5_PQ35_PRE_INJ_2_DURATION: 0.264
+  response: 7E8056214D10294
+- expected_values:
+    A5_PQ35_PRE_INJ_2_DURATION: 0.2884
+  response: 7E8056214D102D1

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22162D|f=2016-
+test_cases:
+- expected_values:
+    A5_PQ35_FUEL_T: 25.8
+  response: 7E80562162D0BAD
+- expected_values:
+    A5_PQ35_FUEL_T: 25.9
+  response: 7E80562162D0BAE
+- expected_values:
+    A5_PQ35_FUEL_T: 26
+  response: 7E80562162D0BAF
+- expected_values:
+    A5_PQ35_FUEL_T: 26.2
+  response: 7E80562162D0BB1
+- expected_values:
+    A5_PQ35_FUEL_T: 26.3
+  response: 7E80562162D0BB2
