@@ -19,6 +19,9 @@ test_cases:
     A5_ACCELERATION: -0.122
   response: 7E805621187FF86
 - expected_values:
+    A5_ACCELERATION: -0.11
+  response: 7E805621187FF92
+- expected_values:
     A5_ACCELERATION: -0.077
   response: 7E805621187FFB3
 - expected_values:

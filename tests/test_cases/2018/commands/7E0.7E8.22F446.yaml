@@ -10,6 +10,9 @@ test_cases:
     A5_AAT_7E0: 12
   response: 7E80462F44634
 - expected_values:
+    A5_AAT_7E0: 13
+  response: 7E80462F44635
+- expected_values:
     A5_AAT_7E0: 15
   response: 7E80462F44637
 - expected_values:

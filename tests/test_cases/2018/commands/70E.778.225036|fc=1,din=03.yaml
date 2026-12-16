@@ -6,6 +6,11 @@ test_cases:
     778100C625036006500
     778219101C901F800AA
 - expected_values:
+    A5_HUMIDITY_SENS_REL: 66.825
+  response: |-
+    778100C625036006800
+    778218701CA020500AA
+- expected_values:
     A5_HUMIDITY_SENS_REL: 64.35
   response: |-
     778100C625036006900

@@ -7,5 +7,5 @@ test_cases:
     A5_INJ_AMOUNT_DEV_CYL_2: -0.23
   response: 7E805621106FFE9
 - expected_values:
-    A5_INJ_AMOUNT_DEV_CYL_2: -0.03
-  response: 7E805621106FFFD
+    A5_INJ_AMOUNT_DEV_CYL_2: -0.01
+  response: 7E805621106FFFF

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_PQ35_TIME_LAST_REGEN: 7.0949006620167252e-06
   response: 7E80762115E000116FE
+- expected_values:
+    A5_PQ35_TIME_LAST_REGEN: 7.1126821189697784e-06
+  response: 7E80762115E000117B1

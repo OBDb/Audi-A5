@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_PQ35_THROT_VALVE_ADAPT: 26.23
   response: 7E8056212FC0A3F
+- expected_values:
+    A5_PQ35_THROT_VALVE_ADAPT: 58.26
+  response: 7E8056212FC16C2

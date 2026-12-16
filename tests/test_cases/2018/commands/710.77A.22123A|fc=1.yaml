@@ -30,3 +30,9 @@ test_cases:
   response: |-
     77A100B62123A000246
     77A21FE0002407AAAAA
+- expected_values:
+    A5_BZE_Q_ELAD: 14758.2
+    A5_BZE_Q_LAD: 14925
+  response: |-
+    77A100B62123A000247
+    77A21020002407EAAAA

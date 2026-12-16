@@ -4,5 +4,8 @@ test_cases:
     A5_DPF_STATISTICS_T: 173.2
   response: 7E80562157C116F
 - expected_values:
+    A5_DPF_STATISTICS_T: 173.7
+  response: 7E80562157C1174
+- expected_values:
     A5_DPF_STATISTICS_T: 173.8
   response: 7E80562157C1175

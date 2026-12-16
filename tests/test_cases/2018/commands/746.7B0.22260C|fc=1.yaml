@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_CLIMATE_FR_L_DEFL_T: 26.8
   response: 7B00562260C010C
+- expected_values:
+    A5_CLIMATE_FR_L_DEFL_T: 31.1
+  response: 7B00562260C0137

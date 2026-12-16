@@ -4,6 +4,9 @@ test_cases:
     A5_PQ35_ENG_START_QTY: 0
   response: '7E8056210690000'
 - expected_values:
+    A5_PQ35_ENG_START_QTY: 12.14
+  response: 7E80562106904BE
+- expected_values:
     A5_PQ35_ENG_START_QTY: 12.2
   response: 7E80562106904C4
 - expected_values:
