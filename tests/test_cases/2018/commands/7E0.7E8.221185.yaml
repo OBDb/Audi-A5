@@ -1,11 +1,32 @@
 command_id: 7E0.7E8.221185
 test_cases:
 - expected_values:
+    A5_PSN_EDGE_REL_AD_CAM_2: 153.625
+  response: 7E805621185099A
+- expected_values:
+    A5_PSN_EDGE_REL_AD_CAM_2: 156.6875
+  response: 7E80562118509CB
+- expected_values:
+    A5_PSN_EDGE_REL_AD_CAM_2: 157.125
+  response: 7E80562118509D2
+- expected_values:
+    A5_PSN_EDGE_REL_AD_CAM_2: 189
+  response: 7E8056211850BD0
+- expected_values:
+    A5_PSN_EDGE_REL_AD_CAM_2: 235.375
+  response: 7E8056211850EB6
+- expected_values:
     A5_PSN_EDGE_REL_AD_CAM_2: 256
   response: '7E8056211851000'
+- expected_values:
+    A5_PSN_EDGE_REL_AD_CAM_2: 260.875
+  response: 7E805621185104E
 - expected_values:
     A5_PSN_EDGE_REL_AD_CAM_2: 272.9375
   response: 7E805621185110F
 - expected_values:
     A5_PSN_EDGE_REL_AD_CAM_2: 358.375
   response: '7E8056211851666'
+- expected_values:
+    A5_PSN_EDGE_REL_AD_CAM_2: 512
+  response: '7E8056211852000'

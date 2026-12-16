@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211B9
 test_cases:
 - expected_values:
+    A5_OIL_P_VLV_SWITCH: 24
+  response: 7E8046211B918
+- expected_values:
     A5_OIL_P_VLV_SWITCH: 56
   response: 7E8046211B938
 - expected_values:
@@ -9,3 +12,6 @@ test_cases:
 - expected_values:
     A5_OIL_P_VLV_SWITCH: 62
   response: 7E8046211B93E
+- expected_values:
+    A5_OIL_P_VLV_SWITCH: 88
+  response: 7E8046211B958

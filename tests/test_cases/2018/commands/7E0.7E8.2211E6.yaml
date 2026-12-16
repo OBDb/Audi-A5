@@ -2,10 +2,7 @@ command_id: 7E0.7E8.2211E6
 test_cases:
 - expected_values:
     A5_MQB_DPF_EXH_VOL: 0
-  response: 7E8076211E6000001AC
-- expected_values:
-    A5_MQB_DPF_EXH_VOL: 0
-  response: 7E8076211E6000001AE
+  response: 7E8076211E60000013F
 - expected_values:
     A5_MQB_DPF_EXH_VOL: 0
   response: 7E8076211E6000001B3
@@ -14,7 +11,4 @@ test_cases:
   response: 7E8076211E600000209
 - expected_values:
     A5_MQB_DPF_EXH_VOL: 0
-  response: 7E8076211E600000297
-- expected_values:
-    A5_MQB_DPF_EXH_VOL: 0
-  response: 7E8076211E6000003AF
+  response: 7E8076211E600000434

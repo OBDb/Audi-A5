@@ -4,8 +4,26 @@ test_cases:
     A5_PQ35_MAIN_INJ_START: 0
   response: 7E8056211F20000
 - expected_values:
+    A5_PQ35_MAIN_INJ_START: 0.08
+  response: 7E8056211F20004
+- expected_values:
+    A5_PQ35_MAIN_INJ_START: 0.28
+  response: 7E8056211F2000E
+- expected_values:
+    A5_PQ35_MAIN_INJ_START: 3.64
+  response: 7E8056211F200B6
+- expected_values:
+    A5_PQ35_MAIN_INJ_START: -4.8
+  response: 7E8056211F2FF10
+- expected_values:
     A5_PQ35_MAIN_INJ_START: -4.56
   response: 7E8056211F2FF1C
+- expected_values:
+    A5_PQ35_MAIN_INJ_START: -4.54
+  response: 7E8056211F2FF1D
+- expected_values:
+    A5_PQ35_MAIN_INJ_START: -4.52
+  response: 7E8056211F2FF1E
 - expected_values:
     A5_PQ35_MAIN_INJ_START: -3.82
   response: 7E8056211F2FF41

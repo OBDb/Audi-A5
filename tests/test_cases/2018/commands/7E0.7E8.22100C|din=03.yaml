@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22100C|din=03
 test_cases:
 - expected_values:
+    A5_PQ35_FUEL_LVL_2: 39
+  response: 7E80562100C0F3C
+- expected_values:
     A5_PQ35_FUEL_LVL_2: 40
   response: 7E80562100C0FA0

@@ -1,20 +1,14 @@
 command_id: 7E0.7E8.221515
 test_cases:
 - expected_values:
-    A5_CAT_T_CALC: 110
-  response: 7E80562151520B9
-- expected_values:
-    A5_CAT_T_CALC: 125
-  response: '7E8056215152326'
+    A5_CAT_T_CALC: 65
+  response: 7E80562151517D4
 - expected_values:
     A5_CAT_T_CALC: 240
   response: 7E8056215153AF2
 - expected_values:
-    A5_CAT_T_CALC: 250
-  response: 7E8056215153CD4
-- expected_values:
     A5_CAT_T_CALC: 255
   response: 7E8056215153D06
 - expected_values:
-    A5_CAT_T_CALC: 265
-  response: 7E8056215153FE7
+    A5_CAT_T_CALC: 355
+  response: 7E80562151551D6

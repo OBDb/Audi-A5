@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_EOT: -47
   response: 7E8056210E60DFF
+- expected_values:
+    A5_EOT: -46
+  response: 7E8056210E60ED7

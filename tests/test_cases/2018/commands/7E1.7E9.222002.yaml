@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.222002
 test_cases:
 - expected_values:
+    A5_ENG_TQ_7E1: 34
+  response: '7E9056220020022'
+- expected_values:
     A5_ENG_TQ_7E1: 36
   response: '7E9056220020024'
+- expected_values:
+    A5_ENG_TQ_7E1: 136
+  response: '7E9056220020088'

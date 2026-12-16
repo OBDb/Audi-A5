@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_PQ35_SOOT_MASS_MEAS: 14.8
   response: 7E80562114E05C8
+- expected_values:
+    A5_PQ35_SOOT_MASS_MEAS: 14.84
+  response: 7E80562114E05CC
+- expected_values:
+    A5_PQ35_SOOT_MASS_MEAS: 15.34
+  response: 7E80562114E05FE

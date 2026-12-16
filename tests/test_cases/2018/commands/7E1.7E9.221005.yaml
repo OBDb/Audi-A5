@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_VSS_ESP: 0.38
   response: '7E9056210050026'
+- expected_values:
+    A5_VSS_ESP: 3.64
+  response: 7E905621005016C
+- expected_values:
+    A5_VSS_ESP: 14.48
+  response: 7E90562100505A8

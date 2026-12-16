@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_OUTSIDE_T_SYSTEM: 11.3
   response: 7B00562260A0071
+- expected_values:
+    A5_OUTSIDE_T_SYSTEM: 11.7
+  response: 7B00562260A0075
+- expected_values:
+    A5_OUTSIDE_T_SYSTEM: 12.5
+  response: 7B00562260A007D

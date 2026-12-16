@@ -7,5 +7,23 @@ test_cases:
     A5_ACCELERATION: 1.397
   response: '7E8056211870575'
 - expected_values:
+    A5_ACCELERATION: -0.557
+  response: 7E805621187FDD3
+- expected_values:
     A5_ACCELERATION: -0.404
   response: 7E805621187FE6C
+- expected_values:
+    A5_ACCELERATION: -0.17
+  response: 7E805621187FF56
+- expected_values:
+    A5_ACCELERATION: -0.122
+  response: 7E805621187FF86
+- expected_values:
+    A5_ACCELERATION: -0.077
+  response: 7E805621187FFB3
+- expected_values:
+    A5_ACCELERATION: -0.071
+  response: 7E805621187FFB9
+- expected_values:
+    A5_ACCELERATION: -0.051
+  response: 7E805621187FFCD

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_ANALYSIS_CLU_1_MAX_T: 1100
   response: 7E905621064044C
+- expected_values:
+    A5_ANALYSIS_CLU_1_MAX_T: 1160
+  response: '7E9056210640488'
+- expected_values:
+    A5_ANALYSIS_CLU_1_MAX_T: 1280
+  response: '7E9056210640500'

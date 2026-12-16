@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_FUEL_T_7E0_2: 25.6
   response: 7E80562111C0BAB
+- expected_values:
+    A5_FUEL_T_7E0_2: 26.6
+  response: 7E80562111C0BB5
+- expected_values:
+    A5_FUEL_T_7E0_2: 29.4
+  response: 7E80562111C0BD1

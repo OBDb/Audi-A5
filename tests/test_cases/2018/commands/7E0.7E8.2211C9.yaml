@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.2211C9
 test_cases:
 - expected_values:
+    A5_FUEL_PMP_ADPT: 1.6
+  response: 7E8056211C90010
+- expected_values:
     A5_FUEL_PMP_ADPT: 2
   response: 7E8056211C90014
+- expected_values:
+    A5_FUEL_PMP_ADPT: 2.1
+  response: 7E8056211C90015

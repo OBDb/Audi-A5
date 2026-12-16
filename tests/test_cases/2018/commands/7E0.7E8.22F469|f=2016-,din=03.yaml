@@ -5,3 +5,13 @@ test_cases:
   response: |-
     7E8100A62F469073332
     7E8217E000000000000
+- expected_values:
+    A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 73
+  response: |-
+    7E8100A62F469074948
+    7E8217F000000000000
+- expected_values:
+    A5_PQ35_HIGH_P_EGR_CLOSING_VAR_1: 74
+  response: |-
+    7E8100A62F469074A4B
+    7E82181000000000000

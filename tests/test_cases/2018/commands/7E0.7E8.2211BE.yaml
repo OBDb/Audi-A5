@@ -1,20 +1,8 @@
 command_id: 7E0.7E8.2211BE
 test_cases:
 - expected_values:
-    A5_EOT_V2: 87.4
-  response: 7E8056211BE0E15
+    A5_EOT_V2: 85.8
+  response: 7E8056211BE0E05
 - expected_values:
-    A5_EOT_V2: 87.8
-  response: 7E8056211BE0E19
-- expected_values:
-    A5_EOT_V2: 87.9
-  response: 7E8056211BE0E1A
-- expected_values:
-    A5_EOT_V2: 88.1
-  response: 7E8056211BE0E1C
-- expected_values:
-    A5_EOT_V2: 88.2
-  response: 7E8056211BE0E1D
-- expected_values:
-    A5_EOT_V2: 88.3
-  response: 7E8056211BE0E1E
+    A5_EOT_V2: 93.7
+  response: 7E8056211BE0E54

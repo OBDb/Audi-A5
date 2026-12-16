@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.221024
 test_cases:
 - expected_values:
-    A5_MQB_AIR_MASS_1: 32.2
-  response: '7E8056210240142'
+    A5_MQB_AIR_MASS_1: 0
+  response: '7E8056210240000'
 - expected_values:
-    A5_MQB_AIR_MASS_1: 33.3
-  response: 7E805621024014D
+    A5_MQB_AIR_MASS_1: 72.4
+  response: 7E80562102402D4
 - expected_values:
-    A5_MQB_AIR_MASS_1: 54.7
-  response: '7E8056210240223'
+    A5_MQB_AIR_MASS_1: 128.6
+  response: '7E8056210240506'

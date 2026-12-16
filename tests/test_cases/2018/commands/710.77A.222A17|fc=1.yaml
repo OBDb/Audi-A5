@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     A5_OVERALL_ENERGY: 5288.85
   response: 77A06622A170013AD
+- expected_values:
+    A5_OVERALL_ENERGY: 5290.95
+  response: 77A06622A170013AF
+- expected_values:
+    A5_OVERALL_ENERGY: 5294.1
+  response: 77A06622A170013B2
+- expected_values:
+    A5_OVERALL_ENERGY: 5298.3
+  response: 77A06622A170013B6

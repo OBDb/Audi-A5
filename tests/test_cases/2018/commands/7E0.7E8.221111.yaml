@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.221111
 test_cases:
 - expected_values:
+    A5_PQ35_RAD_COOL_T_CMD: 78.6
+  response: 7E8056211110DBD
+- expected_values:
+    A5_PQ35_RAD_COOL_T_CMD: 82.3
+  response: 7E8056211110DE2
+- expected_values:
+    A5_PQ35_RAD_COOL_T_CMD: 95.1
+  response: 7E8056211110E62
+- expected_values:
     A5_PQ35_RAD_COOL_T_CMD: 95.2
   response: 7E8056211110E63

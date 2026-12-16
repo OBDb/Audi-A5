@@ -1,20 +1,14 @@
 command_id: 7E0.7E8.2210F6
 test_cases:
 - expected_values:
-    A5_MIS_PER_1000_2: 4437
-  response: 7E8056210F61155
+    A5_MIS_PER_1000_2: 4056
+  response: 7E8056210F60FD8
 - expected_values:
-    A5_MIS_PER_1000_2: 4550
-  response: 7E8056210F611C6
+    A5_MIS_PER_1000_2: 4609
+  response: 7E8056210F61201
 - expected_values:
-    A5_MIS_PER_1000_2: 4736
-  response: 7E8056210F61280
+    A5_MIS_PER_1000_2: 4843
+  response: 7E8056210F612EB
 - expected_values:
-    A5_MIS_PER_1000_2: 4793
-  response: 7E8056210F612B9
-- expected_values:
-    A5_MIS_PER_1000_2: 4825
-  response: 7E8056210F612D9
-- expected_values:
-    A5_MIS_PER_1000_2: 5952
-  response: 7E8056210F61740
+    A5_MIS_PER_1000_2: 5916
+  response: 7E8056210F6171C

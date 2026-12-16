@@ -1,17 +1,14 @@
 command_id: 7E0.7E8.2211DD
 test_cases:
 - expected_values:
-    A5_INT_MANIFOLD_P_CMD: 805.85938
-  response: 7E8056211DD284B
+    A5_INT_MANIFOLD_P_CMD: 572.65625
+  response: 7E8056211DD1CA2
+- expected_values:
+    A5_INT_MANIFOLD_P_CMD: 602.73438
+  response: 7E8056211DD1E23
 - expected_values:
     A5_INT_MANIFOLD_P_CMD: 1007.42188
   response: 7E8056211DD325F
 - expected_values:
-    A5_INT_MANIFOLD_P_CMD: 1007.8125
-  response: 7E8056211DD3264
-- expected_values:
-    A5_INT_MANIFOLD_P_CMD: 1008.20312
-  response: 7E8056211DD3269
-- expected_values:
-    A5_INT_MANIFOLD_P_CMD: 1010.9375
-  response: 7E8056211DD328C
+    A5_INT_MANIFOLD_P_CMD: 1017.96875
+  response: 7E8056211DD32E6

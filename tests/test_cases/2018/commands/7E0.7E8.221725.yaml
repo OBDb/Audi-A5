@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_EARLY_IGN_CNT_CYL_2: 9949
   response: 7E80562172526DD
+- expected_values:
+    A5_EARLY_IGN_CNT_CYL_2: 9964
+  response: 7E80562172526EC
