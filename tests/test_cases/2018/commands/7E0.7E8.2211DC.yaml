@@ -4,5 +4,11 @@ test_cases:
     A5_MAP_RAW: 0
   response: 7E8056211DC0000
 - expected_values:
+    A5_MAP_RAW: 5012.1875
+  response: 7E8056211DCFA9C
+- expected_values:
     A5_MAP_RAW: 5067.5
   response: 7E8056211DCFD60
+- expected_values:
+    A5_MAP_RAW: 5072.42188
+  response: 7E8056211DCFD9F

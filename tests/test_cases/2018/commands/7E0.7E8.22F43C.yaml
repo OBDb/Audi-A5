@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.22F43C
 test_cases:
 - expected_values:
-    A5_EXH_GAS_T: 169.9
-  response: 7E80562F43C0833
-- expected_values:
-    A5_EXH_GAS_T: 183
-  response: 7E80562F43C08B6
+    A5_EXH_GAS_T: 127.4
+  response: 7E80562F43C068A
 - expected_values:
     A5_EXH_GAS_T: 187.1
   response: 7E80562F43C08DF
@@ -13,8 +10,8 @@ test_cases:
     A5_EXH_GAS_T: 192.3
   response: 7E80562F43C0913
 - expected_values:
-    A5_EXH_GAS_T: 196.6
-  response: 7E80562F43C093E
+    A5_EXH_GAS_T: 253.2
+  response: 7E80562F43C0B74
 - expected_values:
-    A5_EXH_GAS_T: 205.8
-  response: 7E80562F43C099A
+    A5_EXH_GAS_T: null
+  response: 7E80562F43C76E4

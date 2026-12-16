@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.22113D|din=03
 test_cases:
 - expected_values:
+    A5_PQ35_O2_SEN_1_LAMBDA: 24.32
+  response: 7E80562113D0980
+- expected_values:
+    A5_PQ35_O2_SEN_1_LAMBDA: 54.36
+  response: 7E80562113D153C
+- expected_values:
     A5_PQ35_O2_SEN_1_LAMBDA: 135.25
   response: 7E80562113D34D5

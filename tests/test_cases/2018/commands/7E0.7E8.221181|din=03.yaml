@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_CHG_ADJUSTER_OUTPUT: 0
   response: '7E8056211810000'
+- expected_values:
+    A5_CHG_ADJUSTER_OUTPUT: 20.58
+  response: 7E805621181080A

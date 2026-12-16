@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_PQ35_OIL_ASH_RESIDUE: 53.2
   response: 7E80562178C0214
+- expected_values:
+    A5_PQ35_OIL_ASH_RESIDUE: 53.3
+  response: 7E80562178C0215

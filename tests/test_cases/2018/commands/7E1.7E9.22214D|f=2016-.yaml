@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.22214D|f=2016-
 test_cases:
 - expected_values:
+    A5_MQB_DL382_CLUTCH_2_P: 0
+  response: 7E90462214D0A
+- expected_values:
     A5_MQB_DL382_CLUTCH_2_P: 4.3
   response: 7E90462214D35
+- expected_values:
+    A5_MQB_DL382_CLUTCH_2_P: 5.5
+  response: 7E90462214D41

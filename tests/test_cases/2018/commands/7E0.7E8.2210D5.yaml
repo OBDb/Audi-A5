@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_LAMBDA_ACT: 0.04297
   response: 7E8056210D500B0
+- expected_values:
+    A5_LAMBDA_ACT: 0.04492
+  response: 7E8056210D500B8

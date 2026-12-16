@@ -4,5 +4,11 @@ test_cases:
     A5_BRAKE_P_7E0: 0
   response: 7E80562195D0000
 - expected_values:
+    A5_BRAKE_P_7E0: 0.18
+  response: 7E80562195D0012
+- expected_values:
+    A5_BRAKE_P_7E0: 0.24
+  response: 7E80562195D0018
+- expected_values:
     A5_BRAKE_P_7E0: 0.42
   response: 7E80562195D002A

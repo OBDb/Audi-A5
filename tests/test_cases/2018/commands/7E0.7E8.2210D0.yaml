@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_PQ35_INJ_1_RAIL_P_1: 0.0164
   response: 7E8056210D00148
+- expected_values:
+    A5_PQ35_INJ_1_RAIL_P_1: 0.0168
+  response: 7E8056210D00150

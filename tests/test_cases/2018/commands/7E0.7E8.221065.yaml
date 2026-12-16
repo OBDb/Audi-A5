@@ -1,20 +1,11 @@
 command_id: 7E0.7E8.221065
 test_cases:
 - expected_values:
-    A5_CYL_HEAD_T: 456.92
-  response: 7E80562106513E6
+    A5_CYL_HEAD_T: 429.56
+  response: 7E805621065134E
 - expected_values:
-    A5_CYL_HEAD_T: 486.62
-  response: 7E805621065148B
-- expected_values:
-    A5_CYL_HEAD_T: 492.2
-  response: 7E80562106514AA
-- expected_values:
-    A5_CYL_HEAD_T: 498.68
-  response: 7E80562106514CE
+    A5_CYL_HEAD_T: 503.18
+  response: 7E80562106514E7
 - expected_values:
     A5_CYL_HEAD_T: 512
   response: '7E8056210651518'
-- expected_values:
-    A5_CYL_HEAD_T: 517.4
-  response: '7E8056210651536'

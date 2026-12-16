@@ -4,11 +4,11 @@ test_cases:
     A5_PQ35_ACCEL_PED_1: 749
   response: 7E8056212210EA1
 - expected_values:
-    A5_PQ35_ACCEL_PED_1: 750
-  response: 7E8056212210EA6
+    A5_PQ35_ACCEL_PED_1: 1230
+  response: '7E8056212211806'
 - expected_values:
-    A5_PQ35_ACCEL_PED_1: 1123
-  response: 7E80562122115EF
+    A5_PQ35_ACCEL_PED_1: 1328
+  response: 7E80562122119F0
 - expected_values:
     A5_PQ35_ACCEL_PED_1: 1655
   response: '7E8056212212053'

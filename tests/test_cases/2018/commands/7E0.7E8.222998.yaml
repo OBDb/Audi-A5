@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_MANUAL_ENG_STARTS: 11962
   response: 7E8056229982EBA
+- expected_values:
+    A5_MANUAL_ENG_STARTS: 11963
+  response: 7E8056229982EBB
+- expected_values:
+    A5_MANUAL_ENG_STARTS: 11967
+  response: 7E8056229982EBF

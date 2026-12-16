@@ -1,14 +1,32 @@
 command_id: 7E0.7E8.2211D5
 test_cases:
 - expected_values:
+    A5_HIGH_FUEL_P: 0.055
+  response: 7E8056211D5006E
+- expected_values:
     A5_HIGH_FUEL_P: 1.229
   response: 7E8056211D5099A
 - expected_values:
     A5_HIGH_FUEL_P: 1.573
   response: 7E8056211D50C4A
 - expected_values:
+    A5_HIGH_FUEL_P: 1.905
+  response: 7E8056211D50EE2
+- expected_values:
     A5_HIGH_FUEL_P: 2.048
   response: 7E8056211D51000
 - expected_values:
+    A5_HIGH_FUEL_P: 2.136
+  response: 7E8056211D510B0
+- expected_values:
+    A5_HIGH_FUEL_P: 2.32
+  response: 7E8056211D51220
+- expected_values:
     A5_HIGH_FUEL_P: 2.429
   response: 7E8056211D512FA
+- expected_values:
+    A5_HIGH_FUEL_P: 2.688
+  response: 7E8056211D51500
+- expected_values:
+    A5_HIGH_FUEL_P: 2.867
+  response: 7E8056211D51666

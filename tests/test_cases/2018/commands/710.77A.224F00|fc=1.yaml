@@ -1,8 +1,14 @@
 command_id: 710.77A.224F00|fc=1
 test_cases:
 - expected_values:
+    A5_GEN_V_ACT: 14.5
+  response: 77A04624F0027
+- expected_values:
     A5_GEN_V_ACT: 14.9
   response: 77A04624F002B
 - expected_values:
     A5_GEN_V_ACT: 15
   response: 77A04624F002C
+- expected_values:
+    A5_GEN_V_ACT: 15.4
+  response: 77A04624F0030

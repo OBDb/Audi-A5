@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_CTRL_MODULE_T_7E1: 73
   response: '7E90462030171'
+- expected_values:
+    A5_CTRL_MODULE_T_7E1: 78
+  response: '7E90462030176'
+- expected_values:
+    A5_CTRL_MODULE_T_7E1: 82
+  response: 7E9046203017A

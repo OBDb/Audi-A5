@@ -4,17 +4,11 @@ test_cases:
     A5_SPEC_VALUE_RAIL_P: 219100
   response: 7E80562121E088F
 - expected_values:
-    A5_SPEC_VALUE_RAIL_P: 223400
-  response: 7E80562121E08BA
-- expected_values:
-    A5_SPEC_VALUE_RAIL_P: 224500
-  response: 7E80562121E08C5
-- expected_values:
-    A5_SPEC_VALUE_RAIL_P: 379500
-  response: 7E80562121E0ED3
+    A5_SPEC_VALUE_RAIL_P: 230400
+  response: 7E80562121E0900
 - expected_values:
     A5_SPEC_VALUE_RAIL_P: 409000
   response: 7E80562121E0FFA
 - expected_values:
-    A5_SPEC_VALUE_RAIL_P: 424200
-  response: 7E80562121E1092
+    A5_SPEC_VALUE_RAIL_P: 867900
+  response: 7E80562121E21E7

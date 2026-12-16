@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_P_BRAKE_SERVO_UNIT: -974.5
   response: 77D05622005C318
+- expected_values:
+    A5_P_BRAKE_SERVO_UNIT: -967.5
+  response: 77D05622005C388
+- expected_values:
+    A5_P_BRAKE_SERVO_UNIT: -957.9375
+  response: 77D05622005C421

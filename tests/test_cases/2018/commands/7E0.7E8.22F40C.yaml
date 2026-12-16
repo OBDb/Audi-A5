@@ -1,20 +1,11 @@
 command_id: 7E0.7E8.22F40C
 test_cases:
 - expected_values:
-    A5_RPM: 628.5
-  response: 7E80562F40C09D2
+    A5_RPM: 0
+  response: 7E80562F40C0000
 - expected_values:
-    A5_RPM: 629
-  response: 7E80562F40C09D4
+    A5_RPM: 1019
+  response: 7E80562F40C0FEC
 - expected_values:
-    A5_RPM: 630
-  response: 7E80562F40C09D8
-- expected_values:
-    A5_RPM: 631
-  response: 7E80562F40C09DC
-- expected_values:
-    A5_RPM: 903
-  response: 7E80562F40C0E1C
-- expected_values:
-    A5_RPM: 1226
-  response: 7E80562F40C1328
+    A5_RPM: 1337
+  response: 7E80562F40C14E4

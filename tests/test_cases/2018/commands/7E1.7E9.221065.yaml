@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.221065
 test_cases:
 - expected_values:
+    A5_CLU_1_T_TIME_RANGE_0: 537.66
+  response: '7E9056210650369'
+- expected_values:
     A5_CLU_1_T_TIME_RANGE_0: 757.82
   response: '7E9056210650394'
+- expected_values:
+    A5_CLU_1_T_TIME_RANGE_0: 322.64
+  response: 7E905621065043F

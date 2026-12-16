@@ -1,8 +1,20 @@
 command_id: 7E0.7E8.2211CD|f=-2022
 test_cases:
 - expected_values:
+    A5_TCO_1_SYS: 25.56641
+  response: 7E8056211CD1991
+- expected_values:
+    A5_TCO_1_SYS: 25.92188
+  response: 7E8056211CD19EC
+- expected_values:
+    A5_TCO_1_SYS: 28.31641
+  response: 7E8056211CD1C51
+- expected_values:
     A5_TCO_1_SYS: 28.80078
   response: 7E8056211CD1CCD
+- expected_values:
+    A5_TCO_1_SYS: 31.67188
+  response: 7E8056211CD1FAC
 - expected_values:
     A5_TCO_1_SYS: 32
   response: 7E8056211CD2000

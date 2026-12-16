@@ -1,5 +1,11 @@
 command_id: 746.7B0.22260C|fc=1
 test_cases:
 - expected_values:
+    A5_CLIMATE_FR_L_DEFL_T: 24.9
+  response: 7B00562260C00F9
+- expected_values:
     A5_CLIMATE_FR_L_DEFL_T: 25.5
   response: 7B00562260C00FF
+- expected_values:
+    A5_CLIMATE_FR_L_DEFL_T: 26.8
+  response: 7B00562260C010C

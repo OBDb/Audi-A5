@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_PQ35_CAMS_ADAPT_PHASE_1: 0.02
   response: 7E8056212FE0001
+- expected_values:
+    A5_PQ35_CAMS_ADAPT_PHASE_1: 0.08
+  response: 7E8056212FE0004
+- expected_values:
+    A5_PQ35_CAMS_ADAPT_PHASE_1: -0.02
+  response: 7E8056212FEFFFF

@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.2214F5|f=2016-,din=03
 test_cases:
 - expected_values:
+    A5_PQ35_DIFF_P: 8
+  response: 7E8056214F50008
+- expected_values:
     A5_PQ35_DIFF_P: 12
   response: 7E8056214F5000C
+- expected_values:
+    A5_PQ35_DIFF_P: 18
+  response: 7E8056214F50012

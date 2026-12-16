@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A5_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.42878
   response: 7E8056214F936E2
+- expected_values:
+    A5_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.42954
+  response: 7E8056214F936FB

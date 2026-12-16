@@ -4,5 +4,17 @@ test_cases:
     A5_ACCEL_PEDAL_POS_1: 14.90196
   response: 7E80462F44926
 - expected_values:
+    A5_ACCEL_PEDAL_POS_1: 18.82353
+  response: 7E80462F44930
+- expected_values:
+    A5_ACCEL_PEDAL_POS_1: 22.7451
+  response: 7E80462F4493A
+- expected_values:
+    A5_ACCEL_PEDAL_POS_1: 25.88235
+  response: 7E80462F44942
+- expected_values:
+    A5_ACCEL_PEDAL_POS_1: 26.66667
+  response: 7E80462F44944
+- expected_values:
     A5_ACCEL_PEDAL_POS_1: 29.41176
   response: 7E80462F4494B

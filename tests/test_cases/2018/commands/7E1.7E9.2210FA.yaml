@@ -1,5 +1,11 @@
 command_id: 7E1.7E9.2210FA
 test_cases:
 - expected_values:
+    A5_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 1.2
+  response: 7E9046210FA16
+- expected_values:
+    A5_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 5.3
+  response: 7E9046210FA3F
+- expected_values:
     A5_PQ35_DL382_CLUTCH_2_ACTUAL_P_RAW_VALUE: 5.4
   response: 7E9046210FA40

@@ -4,14 +4,5 @@ test_cases:
     A5_PQ35_DPF_FUEL_CON_REGEN: 39.65
   response: 7E80562115A0F7D
 - expected_values:
-    A5_PQ35_DPF_FUEL_CON_REGEN: 39.66
-  response: 7E80562115A0F7E
-- expected_values:
-    A5_PQ35_DPF_FUEL_CON_REGEN: 39.69
-  response: 7E80562115A0F81
-- expected_values:
-    A5_PQ35_DPF_FUEL_CON_REGEN: 39.7
-  response: 7E80562115A0F82
-- expected_values:
-    A5_PQ35_DPF_FUEL_CON_REGEN: 39.71
-  response: 7E80562115A0F83
+    A5_PQ35_DPF_FUEL_CON_REGEN: 40.81
+  response: 7E80562115A0FF1

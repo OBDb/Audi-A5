@@ -10,5 +10,11 @@ test_cases:
     A5_PQ35_PRE_INJ_2_DURATION: 0.264
   response: 7E8056214D10294
 - expected_values:
+    A5_PQ35_PRE_INJ_2_DURATION: 0.284
+  response: 7E8056214D102C6
+- expected_values:
     A5_PQ35_PRE_INJ_2_DURATION: 0.2884
   response: 7E8056214D102D1
+- expected_values:
+    A5_PQ35_PRE_INJ_2_DURATION: 0.2888
+  response: 7E8056214D102D2

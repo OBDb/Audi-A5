@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_PQ35_ODO_2: 186167
   response: 7E8076216A90002D737
+- expected_values:
+    A5_PQ35_ODO_2: 186168
+  response: 7E8076216A90002D738
+- expected_values:
+    A5_PQ35_ODO_2: 186179
+  response: 7E8076216A90002D743

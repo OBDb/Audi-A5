@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A5_SPEC_TQ_CLU_2_DATA: 37.75
   response: 7E90562214302F3
+- expected_values:
+    A5_SPEC_TQ_CLU_2_DATA: 71.5
+  response: '7E9056221430596'
+- expected_values:
+    A5_SPEC_TQ_CLU_2_DATA: -500
+  response: 7E905622143D8F0

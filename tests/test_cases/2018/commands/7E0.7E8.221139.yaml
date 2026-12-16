@@ -4,11 +4,8 @@ test_cases:
     A5_MEAN_INJ_QUANTITY: 0
   response: '7E8056211390000'
 - expected_values:
-    A5_MEAN_INJ_QUANTITY: 4.55
-  response: 7E80562113901C7
+    A5_MEAN_INJ_QUANTITY: 2.5
+  response: 7E80562113900FA
 - expected_values:
-    A5_MEAN_INJ_QUANTITY: 4.64
-  response: 7E80562113901D0
-- expected_values:
-    A5_MEAN_INJ_QUANTITY: 4.81
-  response: 7E80562113901E1
+    A5_MEAN_INJ_QUANTITY: 22.58
+  response: 7E80562113908D2
