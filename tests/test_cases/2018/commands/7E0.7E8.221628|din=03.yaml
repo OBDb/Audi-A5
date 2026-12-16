@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_PQ35_INTERCOOLER_AIR_OUTPUT_T: 27.4
   response: 7E8056216280BBD
+- expected_values:
+    A5_PQ35_INTERCOOLER_AIR_OUTPUT_T: 28.7
+  response: 7E8056216280BCA

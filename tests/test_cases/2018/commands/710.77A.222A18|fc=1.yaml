@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_ENTIRE_ENERGY: 14781.8
   response: 77A06622A1802416A
+- expected_values:
+    A5_ENTIRE_ENERGY: 14782.2
+  response: 77A06622A1802416E

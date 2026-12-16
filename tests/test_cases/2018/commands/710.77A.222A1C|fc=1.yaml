@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     A5_GEN_CURRENT: 58.8
   response: 77A05622A1C01F2
+- expected_values:
+    A5_GEN_CURRENT: 66.4
+  response: 77A05622A1C023E

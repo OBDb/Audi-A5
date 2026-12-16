@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_ODO_MILEAGE_HR: 186179.196
   response: 77E076222B80B18DE7C
+- expected_values:
+    A5_ODO_MILEAGE_HR: 186179.402
+  response: 77E076222B80B18DF4A

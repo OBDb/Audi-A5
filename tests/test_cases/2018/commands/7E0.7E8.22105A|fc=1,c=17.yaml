@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_BATTERY_V: 3002
   response: 7E80562105A0BBA
+- expected_values:
+    A5_BATTERY_V: 3028
+  response: 7E80562105A0BD4

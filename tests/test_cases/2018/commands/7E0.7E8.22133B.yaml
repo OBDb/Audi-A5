@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22133B
 test_cases:
 - expected_values:
-    A5_PQ35_CAMS_SPD: 351.9
-  response: 7E80562133B0495
+    A5_PQ35_CAMS_SPD: 11.1
+  response: 7E80562133B0025
 - expected_values:
     A5_PQ35_CAMS_SPD: 379.2
   response: 7E80562133B04F0

@@ -4,5 +4,8 @@ test_cases:
     A5_PQ35_DPF_IN_T: 130.9
   response: 7E8056211B20FC8
 - expected_values:
+    A5_PQ35_DPF_IN_T: 132
+  response: 7E8056211B20FD3
+- expected_values:
     A5_PQ35_DPF_IN_T: 240
   response: 7E8056211B2140B

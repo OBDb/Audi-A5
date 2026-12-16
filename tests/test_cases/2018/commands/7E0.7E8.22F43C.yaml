@@ -4,8 +4,8 @@ test_cases:
     A5_EXH_GAS_T: 127.4
   response: 7E80562F43C068A
 - expected_values:
-    A5_EXH_GAS_T: 187.1
-  response: 7E80562F43C08DF
+    A5_EXH_GAS_T: 136.8
+  response: 7E80562F43C06E8
 - expected_values:
     A5_EXH_GAS_T: 192.3
   response: 7E80562F43C0913

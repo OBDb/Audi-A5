@@ -13,6 +13,9 @@ test_cases:
     A5_PQ35_BOOST_P_CMD: 1007
   response: 7E80562114903EF
 - expected_values:
+    A5_PQ35_BOOST_P_CMD: 1011
+  response: 7E80562114903F3
+- expected_values:
     A5_PQ35_BOOST_P_CMD: 1021
   response: 7E80562114903FD
 - expected_values:

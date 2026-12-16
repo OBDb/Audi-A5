@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A5_PQ35_O2_SEN_1_LAMBDA: 135.25
   response: 7E80562113D34D5
+- expected_values:
+    A5_PQ35_O2_SEN_1_LAMBDA: 319.99
+  response: 7E80562113D7CFF
