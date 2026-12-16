@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221007
+test_cases:
+- expected_values:
+    A5_PQ35_CAMS_START: 1632.4
+  response: 7E8056210071FE2
+- expected_values:
+    A5_PQ35_CAMS_START: 1633.4
+  response: 7E8056210071FE7
+- expected_values:
+    A5_PQ35_CAMS_START: 1633.8
+  response: 7E8056210071FE9
+- expected_values:
+    A5_PQ35_CAMS_START: 1634.6
+  response: 7E8056210071FED
+- expected_values:
+    A5_PQ35_CAMS_START: 1635.8
+  response: 7E8056210071FF3
+- expected_values:
+    A5_PQ35_CAMS_START: 1636.4
+  response: 7E8056210071FF6

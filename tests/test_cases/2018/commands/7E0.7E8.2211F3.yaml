@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211F3
+test_cases:
+- expected_values:
+    A5_PQ35_POST_INJ_2_START: 0
+  response: 7E8056211F30000
+- expected_values:
+    A5_PQ35_POST_INJ_2_START: -30.6
+  response: 7E8056211F3FA06
+- expected_values:
+    A5_PQ35_POST_INJ_2_START: -29.74
+  response: 7E8056211F3FA31

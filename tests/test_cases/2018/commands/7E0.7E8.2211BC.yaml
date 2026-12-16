@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211BC
+test_cases:
+- expected_values:
+    A5_PQ35_OIL_LVL: 67.68
+  response: 7E8056211BC4218
+- expected_values:
+    A5_PQ35_OIL_LVL: 73.912
+  response: 7E8056211BC482E
+- expected_values:
+    A5_PQ35_OIL_LVL: 74.084
+  response: 7E8056211BC4859
+- expected_values:
+    A5_PQ35_OIL_LVL: 74.192
+  response: 7E8056211BC4874
+- expected_values:
+    A5_PQ35_OIL_LVL: 76.072
+  response: 7E8056211BC4A4A
+- expected_values:
+    A5_PQ35_OIL_LVL: 80.668
+  response: 7E8056211BC4EC7

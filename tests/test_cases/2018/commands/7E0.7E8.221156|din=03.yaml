@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221156|din=03
+test_cases:
+- expected_values:
+    A5_PQ35_DIST_LAST_REGEN: 609.789
+  response: 7E80762115600094DFD

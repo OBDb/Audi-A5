@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2214F7
+test_cases:
+- expected_values:
+    A5_PQ35_EXHAUST_GAS_T_SENSOR_2: 172.3
+  response: 7E8056214F71166
+- expected_values:
+    A5_PQ35_EXHAUST_GAS_T_SENSOR_2: 180.7
+  response: 7E8056214F711BA
+- expected_values:
+    A5_PQ35_EXHAUST_GAS_T_SENSOR_2: 193.2
+  response: 7E8056214F71237
+- expected_values:
+    A5_PQ35_EXHAUST_GAS_T_SENSOR_2: 201.7
+  response: 7E8056214F7128C
+- expected_values:
+    A5_PQ35_EXHAUST_GAS_T_SENSOR_2: 203.6
+  response: 7E8056214F7129F
+- expected_values:
+    A5_PQ35_EXHAUST_GAS_T_SENSOR_2: 210
+  response: 7E8056214F712DF

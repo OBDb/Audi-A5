@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221221
+test_cases:
+- expected_values:
+    A5_PQ35_ACCEL_PED_1: 749
+  response: 7E8056212210EA1
+- expected_values:
+    A5_PQ35_ACCEL_PED_1: 750
+  response: 7E8056212210EA6
+- expected_values:
+    A5_PQ35_ACCEL_PED_1: 1123
+  response: 7E80562122115EF
+- expected_values:
+    A5_PQ35_ACCEL_PED_1: 1655
+  response: '7E8056212212053'

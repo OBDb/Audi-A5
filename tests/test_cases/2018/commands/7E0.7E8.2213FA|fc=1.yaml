@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2213FA|fc=1
+test_cases:
+- expected_values:
+    A5_KNOCK_SENS_V_CYL_3_7E0: 0.0679
+  response: 7E8056213FA037A

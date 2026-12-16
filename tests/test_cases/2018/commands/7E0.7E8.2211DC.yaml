@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    A5_MAP_RAW: 0
+  response: 7E8056211DC0000
+- expected_values:
+    A5_MAP_RAW: 5067.5
+  response: 7E8056211DCFD60

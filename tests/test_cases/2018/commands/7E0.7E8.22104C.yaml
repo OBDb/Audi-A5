@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22104C
+test_cases:
+- expected_values:
+    A5_AIR_MASS_SPEC: 270
+  response: 7E80562104C0A8C
+- expected_values:
+    A5_AIR_MASS_SPEC: 322.2
+  response: 7E80562104C0C96
+- expected_values:
+    A5_AIR_MASS_SPEC: 331.2
+  response: 7E80562104C0CF0

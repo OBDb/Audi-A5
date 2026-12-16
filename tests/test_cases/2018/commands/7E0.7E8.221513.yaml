@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221513
+test_cases:
+- expected_values:
+    A5_ECT_LINEAR: -47.99121
+  response: '7E8056215130003'
+- expected_values:
+    A5_ECT_LINEAR: -47.98535
+  response: '7E8056215130005'
+- expected_values:
+    A5_ECT_LINEAR: -47.97949
+  response: '7E8056215130007'
+- expected_values:
+    A5_ECT_LINEAR: -47.96777
+  response: 7E805621513000B
