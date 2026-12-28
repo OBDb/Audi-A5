@@ -668,7 +668,7 @@
   "signals": [
     {"id": "A5_EARLY_DPF_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 1200, "div": 10, "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F9"}, "freq": 5, "filter": { "from": 2013 }, "dbgfilter": { "years": [2015, 2016], "from": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F9"}, "freq": 5, "filter": { "from": 2013 }, "dbgfilter": { "to": 2013, "years": [2015, 2016], "from": 2021 },
   "signals": [
     {"id": "A5_PQ35_DPF_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 1200, "min": -40, "div": 10, "add": -273.1, "nullmin": -40, "nullmax": 1200, "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
   ]},
@@ -800,7 +800,7 @@
   "signals": [
     {"id": "A5_EARLY_COOLANT_T", "path": "Engine", "fmt": { "len": 16, "max": 300, "div": 10, "unit": "celsius" }, "name": "Coolant temperature at radiator outlet"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1135"}, "freq": 5, "filter": { "from": 2010 }, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2018, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1135"}, "freq": 5, "filter": { "from": 2010 }, "dbgfilter": { "to": 2016, "years": [2018, 2021], "from": 2023 },
   "signals": [
     {"id": "A5_COOLANT_T", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Coolant temperature at radiator outlet, raw"}
   ]},
@@ -944,11 +944,11 @@
   "signals": [
     {"id": "A5_ACCELERATION", "path": "Movement", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "div": 1000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Acceleration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1189"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "years": [2017, 2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1189"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_2", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118A"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "years": [2017, 2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118A"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_3", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 3"}
   ]},
@@ -956,19 +956,19 @@
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_4", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118C"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2014, 2015, 2016] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118C"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011], "from": 2013 },
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_5", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 5"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118D"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2014, 2015, 2016] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118D"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011], "from": 2013 },
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_6", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 6"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118E"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2014, 2015, 2016] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118E"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011], "from": 2013 },
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_7", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 7"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118F"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2014, 2015, 2016] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "118F"}, "freq": 1, "filter": { "to": 2016, "from": 2024 }, "dbgfilter": { "to": 2009, "years": [2011], "from": 2013 },
   "signals": [
     {"id": "A5_PQ35_CAMS_EDGE_POS_8", "path": "Engine", "fmt": { "len": 16, "max": 4063.937, "min": -32, "div": 16, "add": -32, "unit": "degrees" }, "name": "Intake camshaft signal edge position adapted edge 8"}
   ]},
@@ -1044,7 +1044,7 @@
   "signals": [
     {"id": "A5_BOOST_REGULATOR_FEEDBACK", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "Boost regulator feedback"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11CD"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2016, "years": [2019, 2021] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11CD"}, "freq": 1, "filter": { "to": 2022 }, "dbgfilter": { "to": 2016, "years": [2019], "from": 2021 },
   "signals": [
     {"id": "A5_TCO_1_SYS", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 256, "nullmin": 0, "unit": "celsius" }, "name": "TCO_1_SYS"}
   ]},
@@ -1500,7 +1500,7 @@
   "signals": [
     {"id": "A5_OIL_ASH_LIM", "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Oil ash limit"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1798"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "to": 2013, "years": [2015, 2016] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1798"}, "freq": 5, "filter": { "to": 2021 }, "dbgfilter": { "to": 2013, "years": [2015, 2016], "from": 2021 },
   "signals": [
     {"id": "A5_MQB_CHARGE_AIR_T_TUBROCHARGER_OUTLET_CALCULATED", "path": "Battery", "fmt": { "len": 16, "max": 3003.6, "min": -273.1, "mul": 1000, "div": 10000, "add": -273.1, "sign": true, "nullmin": -273.1, "unit": "celsius" }, "name": "Charge air temp at the turbocharger outlet, calculated"}
   ]},
